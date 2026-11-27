@@ -34,13 +34,15 @@ and firmware, and most entities are disabled by default.
 
 ## Changes in this fork
 
-Version **0.0.14** brings in improvements from
+Version **0.0.15** brings in improvements from
 [JanJoh/thermiagenesis](https://github.com/JanJoh/thermiagenesis), while keeping
 this fork's Modbus communication and Home Assistant compatibility fixes.
 
 - Nine optional read-only sensors include estimated thermal/electrical power,
   energy figures and reported COP. All nine start disabled.
 - Uses the maintained `thermia-genesis-modbus==1.1.0` register library.
+- Reuses existing manual-installation device identifiers and repairs the duplicate
+  device association introduced in 0.0.14.
 - Keeps existing entity names, unique IDs, device identity and numeric Comfort
   Mode states. Existing gear readings keep their decimal representation.
 - Modbus reads, writes, connection handling, and the setup probe run off the Home

@@ -28,7 +28,7 @@ def test_release_version_is_newer_than_the_installed_fork():
             Path(__file__).parents[1] / "custom_components/thermiagenesis/manifest.json"
         ).read_text()
     )
-    assert AwesomeVersion(manifest["version"]) > AwesomeVersion("0.0.13+fork.1")
+    assert AwesomeVersion(manifest["version"]) > AwesomeVersion("0.0.14")
 
 
 def test_all_previous_names_and_unique_ids_are_preserved():

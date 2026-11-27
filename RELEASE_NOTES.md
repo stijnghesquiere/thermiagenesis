@@ -1,3 +1,38 @@
+# Thermia Genesis 0.0.15
+
+Fixes the device migration regression introduced in 0.0.14. That version assumed
+all installations used `Diplomat Inverter Duo` as their device identifier. A
+manual installation using `Calibra Eco 8` or another identifier could therefore
+acquire a second device, with its entities moved away from the original device.
+
+## Repair
+
+- Resolves the existing device from the current config entry before setting up
+  any entity platform. Existing identifiers and the original device ID are reused.
+- Retains the original device name, model and room assignment when no explicit
+  model option overrides the model.
+- Moves this integration's existing entities from the erroneous duplicate back
+  to the original device, including disabled entities. Entity IDs, custom names,
+  visibility settings and enabled/disabled settings remain unchanged.
+- Removes the now-empty `Diplomat Inverter Duo` duplicate only when it has no
+  remaining entity references, no child devices, and belongs only to this config
+  entry. Unrelated config entries and unrelated entities are left in place.
+- Fresh installations use an identity based on their config entry, with the
+  configured model or a neutral `Thermia Heat Pump` name.
+- Does not guess between multiple possible original device records.
+
+Update through HACS and restart Home Assistant. Keep the original Calibra device
+and the current integration entry in place: the repair reuses them automatically.
+There is no manual registry-file edit or integration recreation.
+
+All Modbus, COP/energy and climate changes from 0.0.14 remain in place.
+Regression tests now reproduce the 0.0.14 two-device case using the real Home
+Assistant registries and all of the integration's registered entity platforms.
+They verify custom entity IDs/names, room assignment, disabled entities and a
+second reload. An additional smoke check covers the migration on Core 2026.11.3.
+
+---
+
 # Thermia Genesis 0.0.14
 
 Adds JanJoh's Genesis register and sensor improvements while retaining this

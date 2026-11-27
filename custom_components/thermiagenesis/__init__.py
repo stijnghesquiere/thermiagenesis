@@ -17,6 +17,7 @@ from thermia_genesis_modbus.const import ATTR_INPUT_SOFTWARE_VERSION_MICRO
 from thermia_genesis_modbus.const import ATTR_INPUT_SOFTWARE_VERSION_MINOR
 
 from .const import DOMAIN
+from .entity import async_resolve_device_info
 from .modbus import ThermiaModbusClient
 
 PLATFORMS = ["sensor", "binary_sensor", "climate", "switch", "number"]
@@ -49,6 +50,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry):
         ]
     )
     await coordinator.async_config_entry_first_refresh()
+    coordinator.device_info = async_resolve_device_info(hass, entry)
 
     hass.data.setdefault(DOMAIN, {})
     hass.data[DOMAIN][entry.entry_id] = coordinator
