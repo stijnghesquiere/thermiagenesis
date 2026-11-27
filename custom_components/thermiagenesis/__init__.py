@@ -12,6 +12,9 @@ from homeassistant.helpers import config_validation as cv
 from homeassistant.helpers.typing import ConfigType
 from homeassistant.helpers.update_coordinator import DataUpdateCoordinator
 from homeassistant.helpers.update_coordinator import UpdateFailed
+from thermia_genesis_modbus.const import ATTR_INPUT_SOFTWARE_VERSION_MAJOR
+from thermia_genesis_modbus.const import ATTR_INPUT_SOFTWARE_VERSION_MICRO
+from thermia_genesis_modbus.const import ATTR_INPUT_SOFTWARE_VERSION_MINOR
 
 from .const import DOMAIN
 from .modbus import ThermiaModbusClient
@@ -38,6 +41,13 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry):
     coordinator = ThermiaGenesisDataUpdateCoordinator(
         hass, entry, host=host, port=port, kind=kind
     )
+    coordinator.registerAttribute(
+        [
+            ATTR_INPUT_SOFTWARE_VERSION_MAJOR,
+            ATTR_INPUT_SOFTWARE_VERSION_MINOR,
+            ATTR_INPUT_SOFTWARE_VERSION_MICRO,
+        ]
+    )
     await coordinator.async_config_entry_first_refresh()
 
     hass.data.setdefault(DOMAIN, {})
@@ -45,7 +55,17 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry):
 
     await hass.config_entries.async_forward_entry_setups(entry, PLATFORMS)
 
+    # Entity setup registers the enabled entities' inputs. Populate those now,
+    # instead of leaving them unknown until the next 30-second update.
+    await coordinator.async_refresh()
+    entry.async_on_unload(entry.add_update_listener(_async_reload_on_update))
+
     return True
+
+
+async def _async_reload_on_update(hass: HomeAssistant, entry: ConfigEntry):
+    """Apply an optional model change without replacing the config entry."""
+    await hass.config_entries.async_reload(entry.entry_id)
 
 
 async def async_unload_entry(hass: HomeAssistant, entry: ConfigEntry):
@@ -97,6 +117,20 @@ class ThermiaGenesisDataUpdateCoordinator(DataUpdateCoordinator):
         """Stop refreshing and wait for active Modbus I/O."""
         await super().async_shutdown()
         await self._modbus.async_close()
+
+    @property
+    def firmware(self):
+        """Return the firmware from the current register values."""
+        data = self.data or {}
+        registers = (
+            ATTR_INPUT_SOFTWARE_VERSION_MAJOR,
+            ATTR_INPUT_SOFTWARE_VERSION_MINOR,
+            ATTR_INPUT_SOFTWARE_VERSION_MICRO,
+        )
+        values = [data.get(register) for register in registers]
+        if any(value is None for value in values):
+            return None
+        return ".".join(str(value) for value in values)
 
     def registerAttribute(self, attribute):
         if type(attribute) is list:

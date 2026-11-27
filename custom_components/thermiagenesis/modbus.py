@@ -1,11 +1,11 @@
-"""Run the synchronous Modbus traffic in pythermiagenesis off the HA loop."""
+"""Run synchronous thermia-genesis-modbus traffic off the HA event loop."""
 
 import asyncio
 from functools import partial
 
 from homeassistant.core import HomeAssistant
-from pythermiagenesis import ThermiaConnectionError
-from pythermiagenesis import ThermiaGenesis
+from thermia_genesis_modbus import ThermiaConnectionError
+from thermia_genesis_modbus import ThermiaGenesis
 
 
 class ThermiaModbusClient:

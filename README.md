@@ -26,20 +26,46 @@ and firmware, and most entities are disabled by default.
 
 | Platform        | Description                                 |
 | --------------- | ------------------------------------------- |
-| `binary_sensor` | Show something `True` or `False`.            |
+| `binary_sensor` | Show something `True` or `False`.           |
 | `climate`       | View and adjust temperature settings.       |
 | `number`        | View and adjust numeric heat pump settings. |
 | `sensor`        | Show info from Thermia Genesis API.         |
-| `switch`        | Switch something `True` or `False`.          |
+| `switch`        | Switch something `True` or `False`.         |
 
 ## Changes in this fork
 
+Version **0.0.14** brings in improvements from
+[JanJoh/thermiagenesis](https://github.com/JanJoh/thermiagenesis), while keeping
+this fork's Modbus communication and Home Assistant compatibility fixes.
+
+- Nine optional read-only sensors include estimated thermal/electrical power,
+  energy figures and reported COP. All nine start disabled.
+- Uses the maintained `thermia-genesis-modbus==1.1.0` register library.
+- Keeps existing entity names, unique IDs, device identity and numeric Comfort
+  Mode states. Existing gear readings keep their decimal representation.
 - Modbus reads, writes, connection handling, and the setup probe run off the Home
-  Assistant event loop. Each connection handles one operation at a time.
+  Assistant event loop. Each client handles one complete operation at a time,
+  including socket cleanup after cancellation.
 - Number entities use the shared 30-second refresh. Climate and switch entities
   also use the shared coordinator for manual refreshes.
 - Climate entities use the native temperature API introduced in Home Assistant
-  Core 2026.11, with support for the earlier API on older Core releases.
+  Core 2026.11, with the earlier API retained for Core 2026.10.
+- Includes corrected units/statistics, register-range fixes, dynamic gear limits,
+  better control ranges, firmware reporting and an optional model field.
+
+Requires Home Assistant **2026.10 or newer**. See
+[release notes](RELEASE_NOTES.md) and [energy monitoring](docs/energy-monitoring.md).
+
+### Updating an existing installation
+
+Download this fork's new release through HACS and restart Home Assistant.
+Retain the existing entry under Settings -> Devices & Services. Your stored
+connection, configured register map, entity IDs and custom names remain in use.
+No additional YAML or second Modbus integration is required.
+
+Enable the optional energy/power/COP entities on the existing device after the
+restart. Their energy reporting period is unconfirmed; they are measurements,
+not cumulative totals for the Energy dashboard.
 
 ## Installation
 

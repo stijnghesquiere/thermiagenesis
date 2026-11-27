@@ -1,23 +1,23 @@
 import logging
 
+import thermia_genesis_modbus.const as thermiaconst
 from homeassistant.components.number import NumberEntity
 from homeassistant.const import PERCENTAGE
 from homeassistant.const import UnitOfTemperature
-from pythermiagenesis.const import REGISTERS
+from thermia_genesis_modbus.const import REGISTERS
 
 from .const import ATTR_DEFAULT_ENABLED
 from .const import ATTR_ICON
 from .const import ATTR_LABEL
-from .const import ATTR_MANUFACTURER
 from .const import ATTR_MAX_VALUE
 from .const import ATTR_MIN_VALUE
 from .const import ATTR_UNIT
 from .const import DOMAIN
+from .const import GEAR_LIMITS
 from .const import NUMBER_TYPES
+from .entity import build_device_info
 
 ATTR_COUNTER = "counter"
-ATTR_FIRMWARE = "firmware"
-ATTR_MODEL = "Diplomat Inverter Duo"
 
 _LOGGER = logging.getLogger(__name__)
 
@@ -28,13 +28,7 @@ async def async_setup_entry(hass, config_entry, async_add_entities):
 
     numbers = []
 
-    device_info = {
-        "identifiers": {(DOMAIN, ATTR_MODEL)},
-        "name": ATTR_MODEL,
-        "manufacturer": ATTR_MANUFACTURER,
-        "model": ATTR_MODEL,
-        "sw_version": coordinator.data.get(ATTR_FIRMWARE),
-    }
+    device_info = build_device_info(coordinator, config_entry)
 
     for number in NUMBER_TYPES:
         if REGISTERS[number][coordinator.kind]:
@@ -51,7 +45,7 @@ def range_for_unit(unit):
 
 
 class ThermiaGenericNumber(NumberEntity):
-    """Define a number updated by the shared Thermia coordinator."""
+    """Define a Thermia generic sensor."""
 
     _attr_should_poll = False
 
@@ -86,7 +80,20 @@ class ThermiaGenericNumber(NumberEntity):
 
     @property
     def native_max_value(self):
-        """Return the state of the sensor."""
+        """Return the highest allowed value.
+
+        Gear limits follow the compressor's own number of gears when the pump reports it, so
+        a 10-gear compressor can be set back to 10 (the static limit was 9).
+        """
+        if self.kind in GEAR_LIMITS:
+            gears = (self.coordinator.data or {}).get(
+                thermiaconst.ATTR_INPUT_COMPRESSOR_AVAILABLE_GEARS
+            )
+            try:
+                if gears is not None and int(gears) >= 1:
+                    return int(gears)
+            except (TypeError, ValueError):
+                pass
         return self.max
 
     @property
@@ -133,6 +140,10 @@ class ThermiaGenericNumber(NumberEntity):
         await super().async_added_to_hass()
         """Connect to dispatcher listening for entity data notifications."""
         self.coordinator.registerAttribute(self.kind)
+        if self.kind in GEAR_LIMITS:
+            self.coordinator.registerAttribute(
+                thermiaconst.ATTR_INPUT_COMPRESSOR_AVAILABLE_GEARS
+            )
         self.async_on_remove(
             self.coordinator.async_add_listener(self.async_write_ha_state)
         )

@@ -1,4 +1,4 @@
-""" Thermia Genesis climate sensors."""
+"""Thermia Genesis climate sensors."""
 
 import logging
 
@@ -18,14 +18,13 @@ from homeassistant.const import UnitOfTemperature
 from .const import ATTR_DEFAULT_ENABLED
 from .const import ATTR_ENABLED
 from .const import ATTR_LABEL
-from .const import ATTR_MANUFACTURER
 from .const import ATTR_STATUS
 from .const import CLIMATE_TYPES
 from .const import DOMAIN
 from .const import KEY_STATUS_VALUE
-
-ATTR_FIRMWARE = "firmware"
-ATTR_MODEL = "Diplomat Inverter Duo"
+from .const import room_temperature_is_present
+from .const import ROOM_TEMPERATURE_REGISTER
+from .entity import build_device_info
 
 _LOGGER = logging.getLogger(__name__)
 
@@ -38,13 +37,7 @@ async def async_setup_entry(hass, config_entry, async_add_entities):
 
     sensors = []
 
-    device_info = {
-        "identifiers": {(DOMAIN, ATTR_MODEL)},
-        "name": ATTR_MODEL,
-        "manufacturer": ATTR_MANUFACTURER,
-        "model": ATTR_MODEL,
-        "sw_version": coordinator.data.get(ATTR_FIRMWARE),
-    }
+    device_info = build_device_info(coordinator, config_entry)
 
     for sensor in CLIMATE_TYPES:
         sensors.append(ThermiaClimateSensor(coordinator, sensor, device_info))
@@ -89,7 +82,12 @@ class ThermiaClimateSensor(ClimateEntity):
     @property
     def native_current_temperature(self):
         """Return the current temperature in Celsius."""
-        val = self.coordinator.data.get(self.meta[ATTR_CURRENT_TEMPERATURE])
+        register = self.meta[ATTR_CURRENT_TEMPERATURE]
+        val = self.coordinator.data.get(register)
+        if register == ROOM_TEMPERATURE_REGISTER and not room_temperature_is_present(
+            val
+        ):
+            return None
         return val
 
     @property

@@ -11,7 +11,7 @@ on:
     - cron: "0 0 * * *"
 
 env:
-  DEFAULT_PYTHON: 3.9
+  DEFAULT_PYTHON: "3.14"
 
 jobs:
   pre-commit:
@@ -24,7 +24,7 @@ jobs:
       - name: Set up Python ${{ env.DEFAULT_PYTHON }}
         uses: actions/setup-python@v5.1.0
         with:
-          python-version: ${{ env.DEFAULT_PYTHON }}
+          python-version: "3.12"
 
       - name: Upgrade pip
         run: |
@@ -33,7 +33,7 @@ jobs:
 
       - name: Install Python modules
         run: |
-          pip install --constraint=.github/workflows/constraints.txt pre-commit black flake8 reorder-python-imports
+          pip install --constraint=.github/workflows/constraints.txt pre-commit black flake8
 
       - name: Run pre-commit on all files
         run: |
@@ -73,8 +73,8 @@ jobs:
           python-version: ${{ env.DEFAULT_PYTHON }}
       - name: Install requirements
         run: |
-          pip install --constraint=.github/workflows/constraints.txt pip
-          pip install -r requirements_test.txt
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements_test.txt
       - name: Tests suite
         run: |
           pytest \
@@ -83,3 +83,19 @@ jobs:
             -n auto \
             -p no:sugar \
             tests
+  native-climate:
+    runs-on: "ubuntu-latest"
+    name: Core 2026.11 native climate API
+    steps:
+      - name: Check out code from GitHub
+        uses: "actions/checkout@v4.1.6"
+      - name: Set up Python 3.14
+        uses: "actions/setup-python@v5.1.0"
+        with:
+          python-version: "3.14"
+      - name: Install current Core and register library
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install homeassistant==2026.11.3 thermia-genesis-modbus==1.1.0
+      - name: Check native climate state and Modbus decoding
+        run: python -m tests.smoke_current_core

@@ -1,0 +1,2624 @@
+[
+  {
+    "platform": "climate",
+    "key": "tap_water",
+    "unique_id": "thermiagenesis_tap_water",
+    "name": "Tap water"
+  },
+  {
+    "platform": "climate",
+    "key": "pool",
+    "unique_id": "thermiagenesis_pool",
+    "name": "Pool"
+  },
+  {
+    "platform": "climate",
+    "key": "heat",
+    "unique_id": "thermiagenesis_heat",
+    "name": "Heat"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_reset_all_alarms",
+    "unique_id": "thermiagenesis_coil_reset_all_alarms",
+    "name": "Reset All Alarms"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_internal_additional_heater",
+    "unique_id": "thermiagenesis_coil_enable_internal_additional_heater",
+    "name": "Enable Internal Additional Heater"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_external_additional_heater",
+    "unique_id": "thermiagenesis_coil_enable_external_additional_heater",
+    "name": "Enable External Additional Heater"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_hgw",
+    "unique_id": "thermiagenesis_coil_enable_hgw",
+    "name": "Enable HGW"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_flow_switch_pressure_switch",
+    "unique_id": "thermiagenesis_coil_enable_flow_switch_pressure_switch",
+    "name": "Enable Flow Switch Pressure Switch"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_tap_water",
+    "unique_id": "thermiagenesis_coil_enable_tap_water",
+    "name": "Enable Tap Water"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_heat",
+    "unique_id": "thermiagenesis_coil_enable_heat",
+    "name": "Enable Heat"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_active_cooling",
+    "unique_id": "thermiagenesis_coil_enable_active_cooling",
+    "name": "Enable Active Cooling"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_mix_valve_1",
+    "unique_id": "thermiagenesis_coil_enable_mix_valve_1",
+    "name": "Enable Mix Valve 1"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_twc",
+    "unique_id": "thermiagenesis_coil_enable_twc",
+    "name": "Enable TWC"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_wcs",
+    "unique_id": "thermiagenesis_coil_enable_wcs",
+    "name": "Enable WCS"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_hot_gas_pump",
+    "unique_id": "thermiagenesis_coil_enable_hot_gas_pump",
+    "name": "Enable Hot Gas Pump"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_mix_valve_2",
+    "unique_id": "thermiagenesis_coil_enable_mix_valve_2",
+    "name": "Enable Mix Valve 2"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_mix_valve_3",
+    "unique_id": "thermiagenesis_coil_enable_mix_valve_3",
+    "name": "Enable Mix Valve 3"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_mix_valve_4",
+    "unique_id": "thermiagenesis_coil_enable_mix_valve_4",
+    "name": "Enable Mix Valve 4"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_mix_valve_5",
+    "unique_id": "thermiagenesis_coil_enable_mix_valve_5",
+    "name": "Enable Mix Valve 5"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_brine_out_monitoring",
+    "unique_id": "thermiagenesis_coil_enable_brine_out_monitoring",
+    "name": "Enable Brine Out Monitoring"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_brine_pump_continuous_operation",
+    "unique_id": "thermiagenesis_coil_enable_brine_pump_continuous_operation",
+    "name": "Enable Brine Pump Continuous Operation"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_system_circulation_pump",
+    "unique_id": "thermiagenesis_coil_enable_system_circulation_pump",
+    "name": "Enable System Circulation Pump"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_dew_point_calculation",
+    "unique_id": "thermiagenesis_coil_enable_dew_point_calculation",
+    "name": "Enable Dew Point Calculation"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_anti_legionella",
+    "unique_id": "thermiagenesis_coil_enable_anti_legionella",
+    "name": "Enable Anti Legionella"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_additional_heater_only",
+    "unique_id": "thermiagenesis_coil_enable_additional_heater_only",
+    "name": "Enable Additional Heater Only"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_current_limitation",
+    "unique_id": "thermiagenesis_coil_enable_current_limitation",
+    "name": "Enable Current Limitation"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_pool",
+    "unique_id": "thermiagenesis_coil_enable_pool",
+    "name": "Enable Pool"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_surplus_heat_chiller",
+    "unique_id": "thermiagenesis_coil_enable_surplus_heat_chiller",
+    "name": "Enable Surplus Heat Chiller"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_surplus_heat_borehole",
+    "unique_id": "thermiagenesis_coil_enable_surplus_heat_borehole",
+    "name": "Enable Surplus Heat Borehole"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_external_additional_heater_for_pool",
+    "unique_id": "thermiagenesis_coil_enable_external_additional_heater_for_pool",
+    "name": "Enable External Additional Heater For Pool"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_internal_additional_heater_for_pool",
+    "unique_id": "thermiagenesis_coil_enable_internal_additional_heater_for_pool",
+    "name": "Enable Internal Additional Heater For Pool"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_passive_cooling",
+    "unique_id": "thermiagenesis_coil_enable_passive_cooling",
+    "name": "Enable Passive Cooling"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_variable_speed_mode_for_condenser_pump",
+    "unique_id": "thermiagenesis_coil_enable_variable_speed_mode_for_condenser_pump",
+    "name": "Enable Variable Speed Mode For Condenser Pump"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_variable_speed_mode_for_brine_pump",
+    "unique_id": "thermiagenesis_coil_enable_variable_speed_mode_for_brine_pump",
+    "name": "Enable Variable Speed Mode For Brine Pump"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_cooling_mode_for_mixing_valve_1",
+    "unique_id": "thermiagenesis_coil_enable_cooling_mode_for_mixing_valve_1",
+    "name": "Enable Cooling Mode For Mixing Valve 1"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_outdoor_temp_dependent_for_cooling_with_mixing_valve_1",
+    "unique_id": "thermiagenesis_coil_enable_outdoor_temp_dependent_for_cooling_with_mixing_valve_1",
+    "name": "Enable Outdoor Temp Dependent For Cooling With Mixing Valve 1"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_internal_brine_pump_to_start_when_cooling_is_active_for_mixing_valve_1",
+    "unique_id": "thermiagenesis_coil_enable_internal_brine_pump_to_start_when_cooling_is_active_for_mixing_valve_1",
+    "name": "Enable Internal Brine Pump To Start When Cooling Is Active For Mixing Valve 1"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_outdoor_temp_dependent_for_external_heater",
+    "unique_id": "thermiagenesis_coil_enable_outdoor_temp_dependent_for_external_heater",
+    "name": "Enable Outdoor Temp Dependent For External Heater"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_brine_in_monitoring",
+    "unique_id": "thermiagenesis_coil_enable_brine_in_monitoring",
+    "name": "Enable Brine In Monitoring"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_fixed_system_supply_set_point",
+    "unique_id": "thermiagenesis_coil_enable_fixed_system_supply_set_point",
+    "name": "Enable Fixed System Supply Set Point"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_evaporator_freeze_protection",
+    "unique_id": "thermiagenesis_coil_enable_evaporator_freeze_protection",
+    "name": "Enable Evaporator Freeze Protection"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_outdoor_temp_dependent_for_cooling_with_mixing_valve_2",
+    "unique_id": "thermiagenesis_coil_enable_outdoor_temp_dependent_for_cooling_with_mixing_valve_2",
+    "name": "Enable Outdoor Temp Dependent For Cooling With Mixing Valve 2"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_dew_point_calculation_on_mixing_valve_2",
+    "unique_id": "thermiagenesis_coil_enable_dew_point_calculation_on_mixing_valve_2",
+    "name": "Enable Dew Point Calculation On Mixing Valve 2"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_outdoor_temp_dependent_for_heating_with_mixing_valve_2",
+    "unique_id": "thermiagenesis_coil_enable_outdoor_temp_dependent_for_heating_with_mixing_valve_2",
+    "name": "Enable Outdoor Temp Dependent For Heating With Mixing Valve 2"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_outdoor_temp_dependent_for_cooling_with_mixing_valve_3",
+    "unique_id": "thermiagenesis_coil_enable_outdoor_temp_dependent_for_cooling_with_mixing_valve_3",
+    "name": "Enable Outdoor Temp Dependent For Cooling With Mixing Valve 3"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_dew_point_calculation_on_mixing_valve_3",
+    "unique_id": "thermiagenesis_coil_enable_dew_point_calculation_on_mixing_valve_3",
+    "name": "Enable Dew Point Calculation On Mixing Valve 3"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_outdoor_temp_dependent_for_heating_with_mixing_valve_3",
+    "unique_id": "thermiagenesis_coil_enable_outdoor_temp_dependent_for_heating_with_mixing_valve_3",
+    "name": "Enable Outdoor Temp Dependent For Heating With Mixing Valve 3"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_outdoor_temp_dependent_for_cooling_with_mixing_valve_4",
+    "unique_id": "thermiagenesis_coil_enable_outdoor_temp_dependent_for_cooling_with_mixing_valve_4",
+    "name": "Enable Outdoor Temp Dependent For Cooling With Mixing Valve 4"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_dew_point_calculation_on_mixing_valve_4",
+    "unique_id": "thermiagenesis_coil_enable_dew_point_calculation_on_mixing_valve_4",
+    "name": "Enable Dew Point Calculation On Mixing Valve 4"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_outdoor_temp_dependent_for_heating_with_mixing_valve_4",
+    "unique_id": "thermiagenesis_coil_enable_outdoor_temp_dependent_for_heating_with_mixing_valve_4",
+    "name": "Enable Outdoor Temp Dependent For Heating With Mixing Valve 4"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_outdoor_temp_dependent_for_cooling_with_mixing_valve_5",
+    "unique_id": "thermiagenesis_coil_enable_outdoor_temp_dependent_for_cooling_with_mixing_valve_5",
+    "name": "Enable Outdoor Temp Dependent For Cooling With Mixing Valve 5"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_dew_point_calculation_on_mixing_valve_5",
+    "unique_id": "thermiagenesis_coil_enable_dew_point_calculation_on_mixing_valve_5",
+    "name": "Enable Dew Point Calculation On Mixing Valve 5"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_outdoor_temp_dependent_for_heating_with_mixing_valve_5",
+    "unique_id": "thermiagenesis_coil_enable_outdoor_temp_dependent_for_heating_with_mixing_valve_5",
+    "name": "Enable Outdoor Temp Dependent For Heating With Mixing Valve 5"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_internal_brine_pump_to_start_when_cooling_is_active_for_mixing_valve_2",
+    "unique_id": "thermiagenesis_coil_enable_internal_brine_pump_to_start_when_cooling_is_active_for_mixing_valve_2",
+    "name": "Enable Internal Brine Pump To Start When Cooling Is Active For Mixing Valve 2"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_internal_brine_pump_to_start_when_cooling_is_active_for_mixing_valve_3",
+    "unique_id": "thermiagenesis_coil_enable_internal_brine_pump_to_start_when_cooling_is_active_for_mixing_valve_3",
+    "name": "Enable Internal Brine Pump To Start When Cooling Is Active For Mixing Valve 3"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_internal_brine_pump_to_start_when_cooling_is_active_for_mixing_valve_4",
+    "unique_id": "thermiagenesis_coil_enable_internal_brine_pump_to_start_when_cooling_is_active_for_mixing_valve_4",
+    "name": "Enable Internal Brine Pump To Start When Cooling Is Active For Mixing Valve 4"
+  },
+  {
+    "platform": "switch",
+    "key": "coil_enable_internal_brine_pump_to_start_when_cooling_is_active_for_mixing_valve_5",
+    "unique_id": "thermiagenesis_coil_enable_internal_brine_pump_to_start_when_cooling_is_active_for_mixing_valve_5",
+    "name": "Enable Internal Brine Pump To Start When Cooling Is Active For Mixing Valve 5"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_alarm_active_class_a",
+    "unique_id": "thermiagenesis_dinput_alarm_active_class_a",
+    "name": "Alarm Active Class A"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_alarm_active_class_b",
+    "unique_id": "thermiagenesis_dinput_alarm_active_class_b",
+    "name": "Alarm Active Class B"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_alarm_active_class_c",
+    "unique_id": "thermiagenesis_dinput_alarm_active_class_c",
+    "name": "Alarm Active Class C"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_alarm_active_class_d",
+    "unique_id": "thermiagenesis_dinput_alarm_active_class_d",
+    "name": "Alarm Active Class D"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_alarm_active_class_e",
+    "unique_id": "thermiagenesis_dinput_alarm_active_class_e",
+    "name": "Alarm Active Class E"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_high_pressure_switch_alarm",
+    "unique_id": "thermiagenesis_dinput_high_pressure_switch_alarm",
+    "name": "High Pressure Switch Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_low_pressure_level_alarm",
+    "unique_id": "thermiagenesis_dinput_low_pressure_level_alarm",
+    "name": "Low Pressure Level Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_high_discharge_pipe_temperature_alarm",
+    "unique_id": "thermiagenesis_dinput_high_discharge_pipe_temperature_alarm",
+    "name": "High Discharge Pipe Temperature Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_operating_pressure_limit_indication",
+    "unique_id": "thermiagenesis_dinput_operating_pressure_limit_indication",
+    "name": "Operating Pressure Limit Indication"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_discharge_pipe_sensor_alarm",
+    "unique_id": "thermiagenesis_dinput_discharge_pipe_sensor_alarm",
+    "name": "Discharge Pipe Sensor Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_liquid_line_sensor_alarm",
+    "unique_id": "thermiagenesis_dinput_liquid_line_sensor_alarm",
+    "name": "Liquid Line Sensor Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_suction_gas_sensor_alarm",
+    "unique_id": "thermiagenesis_dinput_suction_gas_sensor_alarm",
+    "name": "Suction Gas Sensor Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_flow_pressure_switch_alarm",
+    "unique_id": "thermiagenesis_dinput_flow_pressure_switch_alarm",
+    "name": "Flow Pressure Switch Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_power_input_phase_detection_alarm",
+    "unique_id": "thermiagenesis_dinput_power_input_phase_detection_alarm",
+    "name": "Power Input Phase Detection Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_inverter_unit_alarm",
+    "unique_id": "thermiagenesis_dinput_inverter_unit_alarm",
+    "name": "Inverter Unit Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_system_supply_low_temperature_alarm",
+    "unique_id": "thermiagenesis_dinput_system_supply_low_temperature_alarm",
+    "name": "System Supply Low Temperature Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_compressor_low_speed_alarm",
+    "unique_id": "thermiagenesis_dinput_compressor_low_speed_alarm",
+    "name": "Compressor Low Speed Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_low_super_heat_alarm",
+    "unique_id": "thermiagenesis_dinput_low_super_heat_alarm",
+    "name": "Low Super Heat Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_pressure_ratio_out_of_range_alarm",
+    "unique_id": "thermiagenesis_dinput_pressure_ratio_out_of_range_alarm",
+    "name": "Pressure Ratio Out Of Range Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_compressor_pressure_outside_envelope_alarm",
+    "unique_id": "thermiagenesis_dinput_compressor_pressure_outside_envelope_alarm",
+    "name": "Compressor Pressure Outside Envelope Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_brine_temperature_out_of_range_alarm",
+    "unique_id": "thermiagenesis_dinput_brine_temperature_out_of_range_alarm",
+    "name": "Brine Temperature Out Of Range Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_brine_in_sensor_alarm",
+    "unique_id": "thermiagenesis_dinput_brine_in_sensor_alarm",
+    "name": "Brine In Sensor Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_brine_out_sensor_alarm",
+    "unique_id": "thermiagenesis_dinput_brine_out_sensor_alarm",
+    "name": "Brine Out Sensor Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_condenser_in_sensor_alarm",
+    "unique_id": "thermiagenesis_dinput_condenser_in_sensor_alarm",
+    "name": "Condenser In Sensor Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_condenser_out_sensor_alarm",
+    "unique_id": "thermiagenesis_dinput_condenser_out_sensor_alarm",
+    "name": "Condenser Out Sensor Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_outdoor_sensor_alarm",
+    "unique_id": "thermiagenesis_dinput_outdoor_sensor_alarm",
+    "name": "Outdoor Sensor Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_system_supply_line_sensor_alarm",
+    "unique_id": "thermiagenesis_dinput_system_supply_line_sensor_alarm",
+    "name": "System Supply Line Sensor Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_mix_valve_1_supply_line_sensor_alarm",
+    "unique_id": "thermiagenesis_dinput_mix_valve_1_supply_line_sensor_alarm",
+    "name": "Mix Valve 1 Supply Line Sensor Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_mix_valve_2_supply_line_sensor_alarm",
+    "unique_id": "thermiagenesis_dinput_mix_valve_2_supply_line_sensor_alarm",
+    "name": "Mix Valve 2 Supply Line Sensor Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_mix_valve_3_supply_line_sensor_alarm",
+    "unique_id": "thermiagenesis_dinput_mix_valve_3_supply_line_sensor_alarm",
+    "name": "Mix Valve 3 Supply Line Sensor Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_mix_valve_4_supply_line_sensor_alarm",
+    "unique_id": "thermiagenesis_dinput_mix_valve_4_supply_line_sensor_alarm",
+    "name": "Mix Valve 4 Supply Line Sensor Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_mix_valve_5_supply_line_sensor_alarm",
+    "unique_id": "thermiagenesis_dinput_mix_valve_5_supply_line_sensor_alarm",
+    "name": "Mix Valve 5 Supply Line Sensor Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_wcs_return_line_sensor_alarm",
+    "unique_id": "thermiagenesis_dinput_wcs_return_line_sensor_alarm",
+    "name": "Wcs Return Line Sensor Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_twc_supply_line_sensor_alarm",
+    "unique_id": "thermiagenesis_dinput_twc_supply_line_sensor_alarm",
+    "name": "Twc Supply Line Sensor Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_cooling_tank_sensor_alarm",
+    "unique_id": "thermiagenesis_dinput_cooling_tank_sensor_alarm",
+    "name": "Cooling Tank Sensor Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_cooling_supply_line_sensor_alarm",
+    "unique_id": "thermiagenesis_dinput_cooling_supply_line_sensor_alarm",
+    "name": "Cooling Supply Line Sensor Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_cooling_circuit_return_line_sensor_alarm",
+    "unique_id": "thermiagenesis_dinput_cooling_circuit_return_line_sensor_alarm",
+    "name": "Cooling Circuit Return Line Sensor Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_brine_delta_out_of_range_alarm",
+    "unique_id": "thermiagenesis_dinput_brine_delta_out_of_range_alarm",
+    "name": "Brine Delta Out Of Range Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_tap_water_mid_sensor_alarm",
+    "unique_id": "thermiagenesis_dinput_tap_water_mid_sensor_alarm",
+    "name": "Tap Water Mid Sensor Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_twc_circulation_return_sensor_alarm",
+    "unique_id": "thermiagenesis_dinput_twc_circulation_return_sensor_alarm",
+    "name": "Twc Circulation Return Sensor Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_hgw_sensor_alarm",
+    "unique_id": "thermiagenesis_dinput_hgw_sensor_alarm",
+    "name": "Hgw Sensor Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_internal_additional_heater_alarm",
+    "unique_id": "thermiagenesis_dinput_internal_additional_heater_alarm",
+    "name": "Internal Additional Heater Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_brine_in_high_temperature_alarm",
+    "unique_id": "thermiagenesis_dinput_brine_in_high_temperature_alarm",
+    "name": "Brine In High Temperature Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_brine_in_low_temperature_alarm",
+    "unique_id": "thermiagenesis_dinput_brine_in_low_temperature_alarm",
+    "name": "Brine In Low Temperature Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_brine_out_low_temperature_alarm",
+    "unique_id": "thermiagenesis_dinput_brine_out_low_temperature_alarm",
+    "name": "Brine Out Low Temperature Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_twc_circulation_return_low_temperature_alarm",
+    "unique_id": "thermiagenesis_dinput_twc_circulation_return_low_temperature_alarm",
+    "name": "Twc Circulation Return Low Temperature Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_twc_supply_low_temperature_alarm",
+    "unique_id": "thermiagenesis_dinput_twc_supply_low_temperature_alarm",
+    "name": "Twc Supply Low Temperature Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_mix_valve_1_supply_temperature_deviation_alarm",
+    "unique_id": "thermiagenesis_dinput_mix_valve_1_supply_temperature_deviation_alarm",
+    "name": "Mix Valve 1 Supply Temperature Deviation Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_mix_valve_2_supply_temperature_deviation_alarm",
+    "unique_id": "thermiagenesis_dinput_mix_valve_2_supply_temperature_deviation_alarm",
+    "name": "Mix Valve 2 Supply Temperature Deviation Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_mix_valve_3_supply_temperature_deviation_alarm",
+    "unique_id": "thermiagenesis_dinput_mix_valve_3_supply_temperature_deviation_alarm",
+    "name": "Mix Valve 3 Supply Temperature Deviation Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_mix_valve_4_supply_temperature_deviation_alarm",
+    "unique_id": "thermiagenesis_dinput_mix_valve_4_supply_temperature_deviation_alarm",
+    "name": "Mix Valve 4 Supply Temperature Deviation Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_mix_valve_5_supply_temperature_deviation_alarm",
+    "unique_id": "thermiagenesis_dinput_mix_valve_5_supply_temperature_deviation_alarm",
+    "name": "Mix Valve 5 Supply Temperature Deviation Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_wcs_return_line_temperature_deviation_alarm",
+    "unique_id": "thermiagenesis_dinput_wcs_return_line_temperature_deviation_alarm",
+    "name": "Wcs Return Line Temperature Deviation Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_sum_alarm",
+    "unique_id": "thermiagenesis_dinput_sum_alarm",
+    "name": "Sum Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_cooling_circuit_supply_line_temperature_deviation_alarm",
+    "unique_id": "thermiagenesis_dinput_cooling_circuit_supply_line_temperature_deviation_alarm",
+    "name": "Cooling Circuit Supply Line Temperature Deviation Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_cooling_tank_temperature_deviation_alarm",
+    "unique_id": "thermiagenesis_dinput_cooling_tank_temperature_deviation_alarm",
+    "name": "Cooling Tank Temperature Deviation Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_surplus_heat_temperature_deviation_alarm",
+    "unique_id": "thermiagenesis_dinput_surplus_heat_temperature_deviation_alarm",
+    "name": "Surplus Heat Temperature Deviation Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_humidity_room_sensor_alarm",
+    "unique_id": "thermiagenesis_dinput_humidity_room_sensor_alarm",
+    "name": "Humidity Room Sensor Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_surplus_heat_supply_line_sensor_alarm",
+    "unique_id": "thermiagenesis_dinput_surplus_heat_supply_line_sensor_alarm",
+    "name": "Surplus Heat Supply Line Sensor Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_surplus_heat_return_line_sensor_alarm",
+    "unique_id": "thermiagenesis_dinput_surplus_heat_return_line_sensor_alarm",
+    "name": "Surplus Heat Return Line Sensor Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_cooling_tank_return_line_sensor_alarm",
+    "unique_id": "thermiagenesis_dinput_cooling_tank_return_line_sensor_alarm",
+    "name": "Cooling Tank Return Line Sensor Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_temperature_room_sensor_alarm",
+    "unique_id": "thermiagenesis_dinput_temperature_room_sensor_alarm",
+    "name": "Temperature Room Sensor Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_inverter_unit_communication_alarm",
+    "unique_id": "thermiagenesis_dinput_inverter_unit_communication_alarm",
+    "name": "Inverter Unit Communication Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_pool_return_line_sensor_alarm",
+    "unique_id": "thermiagenesis_dinput_pool_return_line_sensor_alarm",
+    "name": "Pool Return Line Sensor Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_external_stop_for_pool",
+    "unique_id": "thermiagenesis_dinput_external_stop_for_pool",
+    "name": "External Stop For Pool"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_external_start_brine_pump",
+    "unique_id": "thermiagenesis_dinput_external_start_brine_pump",
+    "name": "External Start Brine Pump"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_external_relay_for_brine_ground_water_pump",
+    "unique_id": "thermiagenesis_dinput_external_relay_for_brine_ground_water_pump",
+    "name": "External Relay For Brine Ground Water Pump"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_tap_water_end_tank_sensor_alarm",
+    "unique_id": "thermiagenesis_dinput_tap_water_end_tank_sensor_alarm",
+    "name": "Tap Water End Tank Sensor Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_maximum_time_for_anti_legionella_exceeded_alarm",
+    "unique_id": "thermiagenesis_dinput_maximum_time_for_anti_legionella_exceeded_alarm",
+    "name": "Maximum Time For Anti Legionella Exceeded Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_genesis_secondary_unit_alarm",
+    "unique_id": "thermiagenesis_dinput_genesis_secondary_unit_alarm",
+    "name": "Genesis Secondary Unit Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_primary_unit_conflict_alarm",
+    "unique_id": "thermiagenesis_dinput_primary_unit_conflict_alarm",
+    "name": "Primary Unit Conflict Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_primary_unit_no_secondary_alarm",
+    "unique_id": "thermiagenesis_dinput_primary_unit_no_secondary_alarm",
+    "name": "Primary Unit No Secondary Alarm"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_oil_boost_in_progress",
+    "unique_id": "thermiagenesis_dinput_oil_boost_in_progress",
+    "name": "Oil Boost In Progress"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_compressor_control_signal",
+    "unique_id": "thermiagenesis_dinput_compressor_control_signal",
+    "name": "Compressor Control Signal"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_smart_grid_1",
+    "unique_id": "thermiagenesis_dinput_smart_grid_1",
+    "name": "Smart Grid 1"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_external_alarm_input",
+    "unique_id": "thermiagenesis_dinput_external_alarm_input",
+    "name": "External Alarm Input"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_smart_grid_2",
+    "unique_id": "thermiagenesis_dinput_smart_grid_2",
+    "name": "Smart Grid 2"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_external_additional_heater_control_signal",
+    "unique_id": "thermiagenesis_dinput_external_additional_heater_control_signal",
+    "name": "External Additional Heater Control Signal"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_mix_valve_1_circulation_pump_control_signal",
+    "unique_id": "thermiagenesis_dinput_mix_valve_1_circulation_pump_control_signal",
+    "name": "Mix Valve 1 Circulation Pump Control Signal"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_condenser_pump_on_off_control",
+    "unique_id": "thermiagenesis_dinput_condenser_pump_on_off_control",
+    "name": "Condenser Pump On Off Control"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_system_circulation_pump_control_signal",
+    "unique_id": "thermiagenesis_dinput_system_circulation_pump_control_signal",
+    "name": "System Circulation Pump Control Signal"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_hot_gas_circulation_pump_control_signal",
+    "unique_id": "thermiagenesis_dinput_hot_gas_circulation_pump_control_signal",
+    "name": "Hot Gas Circulation Pump Control Signal"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_brine_pump_on_off_control",
+    "unique_id": "thermiagenesis_dinput_brine_pump_on_off_control",
+    "name": "Brine Pump On Off Control"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_external_heater_circulation_pump_control_signal",
+    "unique_id": "thermiagenesis_dinput_external_heater_circulation_pump_control_signal",
+    "name": "External Heater Circulation Pump Control Signal"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_heating_season_active",
+    "unique_id": "thermiagenesis_dinput_heating_season_active",
+    "name": "Heating Season Active"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_external_additional_heater_active",
+    "unique_id": "thermiagenesis_dinput_external_additional_heater_active",
+    "name": "External Additional Heater Active"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_internal_additional_heater_active",
+    "unique_id": "thermiagenesis_dinput_internal_additional_heater_active",
+    "name": "Internal Additional Heater Active"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_hgw_regulation_control_signal",
+    "unique_id": "thermiagenesis_dinput_hgw_regulation_control_signal",
+    "name": "Hgw Regulation Control Signal"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_heat_pump_stopping",
+    "unique_id": "thermiagenesis_dinput_heat_pump_stopping",
+    "name": "Heat Pump Stopping"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_heat_pump_ok_to_start",
+    "unique_id": "thermiagenesis_dinput_heat_pump_ok_to_start",
+    "name": "Heat Pump Ok To Start"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_twc_supply_line_circulation_pump_control_signal",
+    "unique_id": "thermiagenesis_dinput_twc_supply_line_circulation_pump_control_signal",
+    "name": "Twc Supply Line Circulation Pump Control Signal"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_wcs_regulation_control_signal",
+    "unique_id": "thermiagenesis_dinput_wcs_regulation_control_signal",
+    "name": "Wcs Regulation Control Signal"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_wcs_circulation_pump_control_signal",
+    "unique_id": "thermiagenesis_dinput_wcs_circulation_pump_control_signal",
+    "name": "Wcs Circulation Pump Control Signal"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_twc_end_tank_heater_control_signal",
+    "unique_id": "thermiagenesis_dinput_twc_end_tank_heater_control_signal",
+    "name": "Twc End Tank Heater Control Signal"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_pool_directional_valve_position",
+    "unique_id": "thermiagenesis_dinput_pool_directional_valve_position",
+    "name": "Pool Directional Valve Position"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_cooling_circuit_circulation_pump_control_signal",
+    "unique_id": "thermiagenesis_dinput_cooling_circuit_circulation_pump_control_signal",
+    "name": "Cooling Circuit Circulation Pump Control Signal"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_pool_circulation_pump_control_signal",
+    "unique_id": "thermiagenesis_dinput_pool_circulation_pump_control_signal",
+    "name": "Pool Circulation Pump Control Signal"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_surplus_heat_directional_valve_position",
+    "unique_id": "thermiagenesis_dinput_surplus_heat_directional_valve_position",
+    "name": "Surplus Heat Directional Valve Position"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_surplus_heat_circulation_pump_control_signal",
+    "unique_id": "thermiagenesis_dinput_surplus_heat_circulation_pump_control_signal",
+    "name": "Surplus Heat Circulation Pump Control Signal"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_cooling_circuit_regulation_control_signal",
+    "unique_id": "thermiagenesis_dinput_cooling_circuit_regulation_control_signal",
+    "name": "Cooling Circuit Regulation Control Signal"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_surplus_heat_regulation_control_signal",
+    "unique_id": "thermiagenesis_dinput_surplus_heat_regulation_control_signal",
+    "name": "Surplus Heat Regulation Control Signal"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_active_cooling_directional_valve_position",
+    "unique_id": "thermiagenesis_dinput_active_cooling_directional_valve_position",
+    "name": "Active Cooling Directional Valve Position"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_passive_active_cooling_directional_valve_position",
+    "unique_id": "thermiagenesis_dinput_passive_active_cooling_directional_valve_position",
+    "name": "Passive Active Cooling Directional Valve Position"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_pool_regulation_control_signal",
+    "unique_id": "thermiagenesis_dinput_pool_regulation_control_signal",
+    "name": "Pool Regulation Control Signal"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_indication_when_mixing_valve_1_is_producing_passive_cooling",
+    "unique_id": "thermiagenesis_dinput_indication_when_mixing_valve_1_is_producing_passive_cooling",
+    "name": "Indication When Mixing Valve 1 Is Producing Passive Cooling"
+  },
+  {
+    "platform": "binary_sensor",
+    "key": "dinput_compressor_is_unable_to_speed_up",
+    "unique_id": "thermiagenesis_dinput_compressor_is_unable_to_speed_up",
+    "name": "Compressor Is Unable To Speed Up"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_first_prioritised_demand",
+    "unique_id": "thermiagenesis_input_first_prioritised_demand",
+    "name": "First Prioritised Demand"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_compressor_available_gears",
+    "unique_id": "thermiagenesis_input_compressor_available_gears",
+    "name": "Compressor Available Gears"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_compressor_speed_rpm",
+    "unique_id": "thermiagenesis_input_compressor_speed_rpm",
+    "name": "Compressor Speed Rpm"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_external_additional_heater_current_demand",
+    "unique_id": "thermiagenesis_input_external_additional_heater_current_demand",
+    "name": "External Additional Heater Current Demand"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_discharge_pipe_temperature",
+    "unique_id": "thermiagenesis_input_discharge_pipe_temperature",
+    "name": "Discharge Pipe Temperature"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_condenser_in_temperature",
+    "unique_id": "thermiagenesis_input_condenser_in_temperature",
+    "name": "Condenser In Temperature"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_condenser_out_temperature",
+    "unique_id": "thermiagenesis_input_condenser_out_temperature",
+    "name": "Condenser Out Temperature"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_brine_in_temperature",
+    "unique_id": "thermiagenesis_input_brine_in_temperature",
+    "name": "Brine In Temperature"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_brine_out_temperature",
+    "unique_id": "thermiagenesis_input_brine_out_temperature",
+    "name": "Brine Out Temperature"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_system_supply_line_temperature",
+    "unique_id": "thermiagenesis_input_system_supply_line_temperature",
+    "name": "System Supply Line Temperature"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_outdoor_temperature",
+    "unique_id": "thermiagenesis_input_outdoor_temperature",
+    "name": "Outdoor Temperature"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_tap_water_top_temperature",
+    "unique_id": "thermiagenesis_input_tap_water_top_temperature",
+    "name": "Tap Water Top Temperature"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_tap_water_lower_temperature",
+    "unique_id": "thermiagenesis_input_tap_water_lower_temperature",
+    "name": "Tap Water Lower Temperature"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_tap_water_weighted_temperature",
+    "unique_id": "thermiagenesis_input_tap_water_weighted_temperature",
+    "name": "Tap Water Weighted Temperature"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_system_supply_line_calculated_set_point",
+    "unique_id": "thermiagenesis_input_system_supply_line_calculated_set_point",
+    "name": "System Supply Line Calculated Set Point"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_selected_heat_curve",
+    "unique_id": "thermiagenesis_input_selected_heat_curve",
+    "name": "Selected Heat Curve"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_heat_curve_x_coordinate_1",
+    "unique_id": "thermiagenesis_input_heat_curve_x_coordinate_1",
+    "name": "Heat Curve X Coordinate 1"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_heat_curve_x_coordinate_2",
+    "unique_id": "thermiagenesis_input_heat_curve_x_coordinate_2",
+    "name": "Heat Curve X Coordinate 2"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_heat_curve_x_coordinate_3",
+    "unique_id": "thermiagenesis_input_heat_curve_x_coordinate_3",
+    "name": "Heat Curve X Coordinate 3"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_heat_curve_x_coordinate_4",
+    "unique_id": "thermiagenesis_input_heat_curve_x_coordinate_4",
+    "name": "Heat Curve X Coordinate 4"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_heat_curve_x_coordinate_5",
+    "unique_id": "thermiagenesis_input_heat_curve_x_coordinate_5",
+    "name": "Heat Curve X Coordinate 5"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_heat_curve_x_coordinate_6",
+    "unique_id": "thermiagenesis_input_heat_curve_x_coordinate_6",
+    "name": "Heat Curve X Coordinate 6"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_heat_curve_x_coordinate_7",
+    "unique_id": "thermiagenesis_input_heat_curve_x_coordinate_7",
+    "name": "Heat Curve X Coordinate 7"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_cooling_season_integral_value",
+    "unique_id": "thermiagenesis_input_cooling_season_integral_value",
+    "name": "Cooling Season Integral Value"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_condenser_circulation_pump_speed",
+    "unique_id": "thermiagenesis_input_condenser_circulation_pump_speed",
+    "name": "Condenser Circulation Pump Speed"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_mix_valve_1_supply_line_temperature",
+    "unique_id": "thermiagenesis_input_mix_valve_1_supply_line_temperature",
+    "name": "Mix Valve 1 Supply Line Temperature"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_buffer_tank_temperature",
+    "unique_id": "thermiagenesis_input_buffer_tank_temperature",
+    "name": "Buffer Tank Temperature"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_mix_valve_1_position",
+    "unique_id": "thermiagenesis_input_mix_valve_1_position",
+    "name": "Mix Valve 1 Position"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_brine_circulation_pump_speed",
+    "unique_id": "thermiagenesis_input_brine_circulation_pump_speed",
+    "name": "Brine Circulation Pump Speed"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_hgw_supply_line_temperature",
+    "unique_id": "thermiagenesis_input_hgw_supply_line_temperature",
+    "name": "Hgw Supply Line Temperature"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_hot_water_directional_valve_position",
+    "unique_id": "thermiagenesis_input_hot_water_directional_valve_position",
+    "name": "Hot Water Directional Valve Position"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_compressor_operating_hours",
+    "unique_id": "thermiagenesis_input_compressor_operating_hours",
+    "name": "Compressor Operating Hours"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_tap_water_operating_hours",
+    "unique_id": "thermiagenesis_input_tap_water_operating_hours",
+    "name": "Tap Water Operating Hours"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_external_additional_heater_operating_hours",
+    "unique_id": "thermiagenesis_input_external_additional_heater_operating_hours",
+    "name": "External Additional Heater Operating Hours"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_compressor_speed_percent",
+    "unique_id": "thermiagenesis_input_compressor_speed_percent",
+    "name": "Compressor Speed Percent"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_second_prioritised_demand",
+    "unique_id": "thermiagenesis_input_second_prioritised_demand",
+    "name": "Second Prioritised Demand"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_third_prioritised_demand",
+    "unique_id": "thermiagenesis_input_third_prioritised_demand",
+    "name": "Third Prioritised Demand"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_software_version_major",
+    "unique_id": "thermiagenesis_input_software_version_major",
+    "name": "Software Version Major"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_software_version_minor",
+    "unique_id": "thermiagenesis_input_software_version_minor",
+    "name": "Software Version Minor"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_software_version_micro",
+    "unique_id": "thermiagenesis_input_software_version_micro",
+    "name": "Software Version Micro"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_compressor_temporarily_blocked",
+    "unique_id": "thermiagenesis_input_compressor_temporarily_blocked",
+    "name": "Compressor Temporarily Blocked"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_compressor_current_gear",
+    "unique_id": "thermiagenesis_input_compressor_current_gear",
+    "name": "Compressor Current Gear"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_queued_demand_first_priority",
+    "unique_id": "thermiagenesis_input_queued_demand_first_priority",
+    "name": "Queued Demand First Priority"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_queued_demand_second_priority",
+    "unique_id": "thermiagenesis_input_queued_demand_second_priority",
+    "name": "Queued Demand Second Priority"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_queued_demand_third_priority",
+    "unique_id": "thermiagenesis_input_queued_demand_third_priority",
+    "name": "Queued Demand Third Priority"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_queued_demand_fourth_priority",
+    "unique_id": "thermiagenesis_input_queued_demand_fourth_priority",
+    "name": "Queued Demand Fourth Priority"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_queued_demand_fifth_priority",
+    "unique_id": "thermiagenesis_input_queued_demand_fifth_priority",
+    "name": "Queued Demand Fifth Priority"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_internal_additional_heater_current_step",
+    "unique_id": "thermiagenesis_input_internal_additional_heater_current_step",
+    "name": "Internal Additional Heater Current Step"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_buffer_tank_charge_set_point",
+    "unique_id": "thermiagenesis_input_buffer_tank_charge_set_point",
+    "name": "Buffer Tank Charge Set Point"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_electric_meter_l1_current",
+    "unique_id": "thermiagenesis_input_electric_meter_l1_current",
+    "name": "Electric Meter L1 Current"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_electric_meter_l2_current",
+    "unique_id": "thermiagenesis_input_electric_meter_l2_current",
+    "name": "Electric Meter L2 Current"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_electric_meter_l3_current",
+    "unique_id": "thermiagenesis_input_electric_meter_l3_current",
+    "name": "Electric Meter L3 Current"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_electric_meter_l1_0_voltage",
+    "unique_id": "thermiagenesis_input_electric_meter_l1_0_voltage",
+    "name": "Electric Meter L1 0 Voltage"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_electric_meter_l2_0_voltage",
+    "unique_id": "thermiagenesis_input_electric_meter_l2_0_voltage",
+    "name": "Electric Meter L2 0 Voltage"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_electric_meter_l3_0_voltage",
+    "unique_id": "thermiagenesis_input_electric_meter_l3_0_voltage",
+    "name": "Electric Meter L3 0 Voltage"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_electric_meter_l1_l2_voltage",
+    "unique_id": "thermiagenesis_input_electric_meter_l1_l2_voltage",
+    "name": "Electric Meter L1 L2 Voltage"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_electric_meter_l2_l3_voltage",
+    "unique_id": "thermiagenesis_input_electric_meter_l2_l3_voltage",
+    "name": "Electric Meter L2 L3 Voltage"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_electric_meter_l3_l1_voltage",
+    "unique_id": "thermiagenesis_input_electric_meter_l3_l1_voltage",
+    "name": "Electric Meter L3 L1 Voltage"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_electric_meter_l1_power",
+    "unique_id": "thermiagenesis_input_electric_meter_l1_power",
+    "name": "Electric Meter L1 Power"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_electric_meter_l2_power",
+    "unique_id": "thermiagenesis_input_electric_meter_l2_power",
+    "name": "Electric Meter L2 Power"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_electric_meter_l3_power",
+    "unique_id": "thermiagenesis_input_electric_meter_l3_power",
+    "name": "Electric Meter L3 Power"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_electric_meter_meter_value",
+    "unique_id": "thermiagenesis_input_electric_meter_meter_value",
+    "name": "Electric Meter Meter Value"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_comfort_mode",
+    "unique_id": "thermiagenesis_input_comfort_mode",
+    "name": "Comfort Mode"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_electric_meter_kwh_total",
+    "unique_id": "thermiagenesis_input_electric_meter_kwh_total",
+    "name": "Electric Meter Kwh Total"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_wcs_valve_position",
+    "unique_id": "thermiagenesis_input_wcs_valve_position",
+    "name": "WCS Valve Position"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_twc_valve_position",
+    "unique_id": "thermiagenesis_input_twc_valve_position",
+    "name": "TWC Valve Position"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_mix_valve_2_position",
+    "unique_id": "thermiagenesis_input_mix_valve_2_position",
+    "name": "Mix Valve 2 Position"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_mix_valve_3_position",
+    "unique_id": "thermiagenesis_input_mix_valve_3_position",
+    "name": "Mix Valve 3 Position"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_mix_valve_4_position",
+    "unique_id": "thermiagenesis_input_mix_valve_4_position",
+    "name": "Mix Valve 4 Position"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_mix_valve_5_position",
+    "unique_id": "thermiagenesis_input_mix_valve_5_position",
+    "name": "Mix Valve 5 Position"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_dew_point_room",
+    "unique_id": "thermiagenesis_input_dew_point_room",
+    "name": "Dew Point Room"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_cooling_supply_line_mix_valve_position",
+    "unique_id": "thermiagenesis_input_cooling_supply_line_mix_valve_position",
+    "name": "Cooling Supply Line Mix Valve Position"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_surplus_heat_fan_speed",
+    "unique_id": "thermiagenesis_input_surplus_heat_fan_speed",
+    "name": "Surplus Heat Fan Speed"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_pool_supply_line_mix_valve_position",
+    "unique_id": "thermiagenesis_input_pool_supply_line_mix_valve_position",
+    "name": "Pool Supply Line Mix Valve Position"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_twc_supply_line_temperature",
+    "unique_id": "thermiagenesis_input_twc_supply_line_temperature",
+    "name": "TWC Supply Line Temperature"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_twc_return_temperature",
+    "unique_id": "thermiagenesis_input_twc_return_temperature",
+    "name": "TWC Return Temperature"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_wcs_return_line_temperature",
+    "unique_id": "thermiagenesis_input_wcs_return_line_temperature",
+    "name": "WCS Return Line Temperature"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_twc_end_tank_temperature",
+    "unique_id": "thermiagenesis_input_twc_end_tank_temperature",
+    "name": "TWC End Tank Temperature"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_mix_valve_2_supply_line_temperature",
+    "unique_id": "thermiagenesis_input_mix_valve_2_supply_line_temperature",
+    "name": "Mix Valve 2 Supply Line Temperature"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_mix_valve_3_supply_line_temperature",
+    "unique_id": "thermiagenesis_input_mix_valve_3_supply_line_temperature",
+    "name": "Mix Valve 3 Supply Line Temperature"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_mix_valve_4_supply_line_temperature",
+    "unique_id": "thermiagenesis_input_mix_valve_4_supply_line_temperature",
+    "name": "Mix Valve 4 Supply Line Temperature"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_cooling_circuit_return_line_temperature",
+    "unique_id": "thermiagenesis_input_cooling_circuit_return_line_temperature",
+    "name": "Cooling Circuit Return Line Temperature"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_cooling_tank_temperature",
+    "unique_id": "thermiagenesis_input_cooling_tank_temperature",
+    "name": "Cooling Tank Temperature"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_cooling_tank_return_line_temperature",
+    "unique_id": "thermiagenesis_input_cooling_tank_return_line_temperature",
+    "name": "Cooling Tank Return Line Temperature"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_cooling_circuit_supply_line_temperature",
+    "unique_id": "thermiagenesis_input_cooling_circuit_supply_line_temperature",
+    "name": "Cooling Circuit Supply Line Temperature"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_mix_valve_5_supply_line_temperature",
+    "unique_id": "thermiagenesis_input_mix_valve_5_supply_line_temperature",
+    "name": "Mix Valve 5 Supply Line Temperature"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_mix_valve_2_return_line_temperature",
+    "unique_id": "thermiagenesis_input_mix_valve_2_return_line_temperature",
+    "name": "Mix Valve 2 Return Line Temperature"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_mix_valve_3_return_line_temperature",
+    "unique_id": "thermiagenesis_input_mix_valve_3_return_line_temperature",
+    "name": "Mix Valve 3 Return Line Temperature"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_mix_valve_4_return_line_temperature",
+    "unique_id": "thermiagenesis_input_mix_valve_4_return_line_temperature",
+    "name": "Mix Valve 4 Return Line Temperature"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_mix_valve_5_return_line_temperature",
+    "unique_id": "thermiagenesis_input_mix_valve_5_return_line_temperature",
+    "name": "Mix Valve 5 Return Line Temperature"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_surplus_heat_return_line_temperature",
+    "unique_id": "thermiagenesis_input_surplus_heat_return_line_temperature",
+    "name": "Surplus Heat Return Line Temperature"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_surplus_heat_supply_line_temperature",
+    "unique_id": "thermiagenesis_input_surplus_heat_supply_line_temperature",
+    "name": "Surplus Heat Supply Line Temperature"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_pool_supply_line_temperature",
+    "unique_id": "thermiagenesis_input_pool_supply_line_temperature",
+    "name": "Pool Supply Line Temperature"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_pool_return_line_temperature",
+    "unique_id": "thermiagenesis_input_pool_return_line_temperature",
+    "name": "Pool Return Line Temperature"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_room_temperature_sensor",
+    "unique_id": "thermiagenesis_input_room_temperature_sensor",
+    "name": "Room Temperature Sensor"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_bubble_point",
+    "unique_id": "thermiagenesis_input_bubble_point",
+    "name": "Bubble Point"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_dew_point",
+    "unique_id": "thermiagenesis_input_dew_point",
+    "name": "Dew Point"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_superheat_temperature",
+    "unique_id": "thermiagenesis_input_superheat_temperature",
+    "name": "Superheat Temperature"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_sub_cooling_temperature",
+    "unique_id": "thermiagenesis_input_sub_cooling_temperature",
+    "name": "Sub Cooling Temperature"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_low_pressure_side",
+    "unique_id": "thermiagenesis_input_low_pressure_side",
+    "name": "Low Pressure Side"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_high_pressure_side",
+    "unique_id": "thermiagenesis_input_high_pressure_side",
+    "name": "High Pressure Side"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_liquid_line_temperature",
+    "unique_id": "thermiagenesis_input_liquid_line_temperature",
+    "name": "Liquid Line Temperature"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_suction_gas_temperature",
+    "unique_id": "thermiagenesis_input_suction_gas_temperature",
+    "name": "Suction Gas Temperature"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_heating_season_integral_value",
+    "unique_id": "thermiagenesis_input_heating_season_integral_value",
+    "name": "Heating Season Integral Value"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_p_value_for_gear_shifting_and_demand_calculation",
+    "unique_id": "thermiagenesis_input_p_value_for_gear_shifting_and_demand_calculation",
+    "name": "P Value For Gear Shifting And Demand Calculation"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_i_value_for_gear_shifting_and_demand_calculation",
+    "unique_id": "thermiagenesis_input_i_value_for_gear_shifting_and_demand_calculation",
+    "name": "I Value For Gear Shifting And Demand Calculation"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_d_value_for_gear_shifting_and_demand_calculation",
+    "unique_id": "thermiagenesis_input_d_value_for_gear_shifting_and_demand_calculation",
+    "name": "D Value For Gear Shifting And Demand Calculation"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_i_value_for_compressor_on_off_buffer_tank",
+    "unique_id": "thermiagenesis_input_i_value_for_compressor_on_off_buffer_tank",
+    "name": "I Value For Compressor On Off Buffer Tank"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_p_value_for_compressor_on_off_buffer_tank",
+    "unique_id": "thermiagenesis_input_p_value_for_compressor_on_off_buffer_tank",
+    "name": "P Value For Compressor On Off Buffer Tank"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_mix_valve_cooling_opening_degree",
+    "unique_id": "thermiagenesis_input_mix_valve_cooling_opening_degree",
+    "name": "Mix Valve Cooling Opening Degree"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_desired_gear_for_tap_water",
+    "unique_id": "thermiagenesis_input_desired_gear_for_tap_water",
+    "name": "Desired Gear For Tap Water"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_desired_gear_for_heating",
+    "unique_id": "thermiagenesis_input_desired_gear_for_heating",
+    "name": "Desired Gear For Heating"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_desired_gear_for_cooling",
+    "unique_id": "thermiagenesis_input_desired_gear_for_cooling",
+    "name": "Desired Gear For Cooling"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_desired_gear_for_pool",
+    "unique_id": "thermiagenesis_input_desired_gear_for_pool",
+    "name": "Desired Gear For Pool"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_number_of_available_secondaries_genesis",
+    "unique_id": "thermiagenesis_input_number_of_available_secondaries_genesis",
+    "name": "Number Of Available Secondaries Genesis"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_number_of_available_secondaries_legacy",
+    "unique_id": "thermiagenesis_input_number_of_available_secondaries_legacy",
+    "name": "Number Of Available Secondaries Legacy"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_total_distributed_gears_to_all_units",
+    "unique_id": "thermiagenesis_input_total_distributed_gears_to_all_units",
+    "name": "Total Distributed Gears To All Units"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_maximum_gear_out_of_all_the_currently_requested_gears",
+    "unique_id": "thermiagenesis_input_maximum_gear_out_of_all_the_currently_requested_gears",
+    "name": "Maximum Gear Out Of All The Currently Requested Gears"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_desired_temperature_distribution_circuit_mix_valve_1",
+    "unique_id": "thermiagenesis_input_desired_temperature_distribution_circuit_mix_valve_1",
+    "name": "Desired Temperature Distribution Circuit Mix Valve 1"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_desired_temperature_distribution_circuit_mix_valve_2",
+    "unique_id": "thermiagenesis_input_desired_temperature_distribution_circuit_mix_valve_2",
+    "name": "Desired Temperature Distribution Circuit Mix Valve 2"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_desired_temperature_distribution_circuit_mix_valve_3",
+    "unique_id": "thermiagenesis_input_desired_temperature_distribution_circuit_mix_valve_3",
+    "name": "Desired Temperature Distribution Circuit Mix Valve 3"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_desired_temperature_distribution_circuit_mix_valve_4",
+    "unique_id": "thermiagenesis_input_desired_temperature_distribution_circuit_mix_valve_4",
+    "name": "Desired Temperature Distribution Circuit Mix Valve 4"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_desired_temperature_distribution_circuit_mix_valve_5",
+    "unique_id": "thermiagenesis_input_desired_temperature_distribution_circuit_mix_valve_5",
+    "name": "Desired Temperature Distribution Circuit Mix Valve 5"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_disconnect_hot_gas_end_tank",
+    "unique_id": "thermiagenesis_input_disconnect_hot_gas_end_tank",
+    "name": "Disconnect Hot Gas End Tank"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_legacy_heat_pump_compressor_running",
+    "unique_id": "thermiagenesis_input_legacy_heat_pump_compressor_running",
+    "name": "Legacy Heat Pump Compressor Running"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_legacy_heat_pump_reporting_alarm",
+    "unique_id": "thermiagenesis_input_legacy_heat_pump_reporting_alarm",
+    "name": "Legacy Heat Pump Reporting Alarm"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_legacy_heat_pump_start_signal",
+    "unique_id": "thermiagenesis_input_legacy_heat_pump_start_signal",
+    "name": "Legacy Heat Pump Start Signal"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_legacy_heat_pump_tap_water_signal",
+    "unique_id": "thermiagenesis_input_legacy_heat_pump_tap_water_signal",
+    "name": "Legacy Heat Pump Tap Water Signal"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_primary_unit_alarm_combined_output_of_all_class_d_alarms",
+    "unique_id": "thermiagenesis_input_primary_unit_alarm_combined_output_of_all_class_d_alarms",
+    "name": "Primary Unit Alarm Combined Output Of All Class D Alarms"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_primary_unit_alarm_primary_unit_has_lost_communication",
+    "unique_id": "thermiagenesis_input_primary_unit_alarm_primary_unit_has_lost_communication",
+    "name": "Primary Unit Alarm Primary Unit Has Lost Communication"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_primary_unit_alarm_class_a_alarm_detected_on_the_genesis_secondary",
+    "unique_id": "thermiagenesis_input_primary_unit_alarm_class_a_alarm_detected_on_the_genesis_secondary",
+    "name": "Primary Unit Alarm Class A Alarm Detected On The Genesis Secondary"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_primary_unit_alarm_class_b_alarm_detected_on_the_genesis_secondary",
+    "unique_id": "thermiagenesis_input_primary_unit_alarm_class_b_alarm_detected_on_the_genesis_secondary",
+    "name": "Primary Unit Alarm Class B Alarm Detected On The Genesis Secondary"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_primary_unit_alarm_combined_output_of_all_class_e_alarms",
+    "unique_id": "thermiagenesis_input_primary_unit_alarm_combined_output_of_all_class_e_alarms",
+    "name": "Primary Unit Alarm Combined Output Of All Class E Alarms"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_primary_unit_alarm_general_legacy_heat_pump_alarm",
+    "unique_id": "thermiagenesis_input_primary_unit_alarm_general_legacy_heat_pump_alarm",
+    "name": "Primary Unit Alarm General Legacy Heat Pump Alarm"
+  },
+  {
+    "platform": "sensor",
+    "key": "input_primary_unit_alarm_primary_unit_can_not_communicate_with_expansion",
+    "unique_id": "thermiagenesis_input_primary_unit_alarm_primary_unit_can_not_communicate_with_expansion",
+    "name": "Primary Unit Alarm Primary Unit Can Not Communicate With Expansion"
+  },
+  {
+    "platform": "number",
+    "key": "holding_operational_mode",
+    "unique_id": "thermiagenesis_holding_operational_mode",
+    "name": "Operational Mode"
+  },
+  {
+    "platform": "number",
+    "key": "holding_max_limitation",
+    "unique_id": "thermiagenesis_holding_max_limitation",
+    "name": "Max Limitation"
+  },
+  {
+    "platform": "number",
+    "key": "holding_min_limitation",
+    "unique_id": "thermiagenesis_holding_min_limitation",
+    "name": "Min Limitation"
+  },
+  {
+    "platform": "number",
+    "key": "holding_comfort_wheel_setting",
+    "unique_id": "thermiagenesis_holding_comfort_wheel_setting",
+    "name": "Comfort Wheel Setting"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_heat_curve_y_1",
+    "unique_id": "thermiagenesis_holding_set_point_heat_curve_y_1",
+    "name": "Set Point Heat Curve Y 1"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_heat_curve_y_2",
+    "unique_id": "thermiagenesis_holding_set_point_heat_curve_y_2",
+    "name": "Set Point Heat Curve Y 2"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_heat_curve_y_3",
+    "unique_id": "thermiagenesis_holding_set_point_heat_curve_y_3",
+    "name": "Set Point Heat Curve Y 3"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_heat_curve_y_4",
+    "unique_id": "thermiagenesis_holding_set_point_heat_curve_y_4",
+    "name": "Set Point Heat Curve Y 4"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_heat_curve_y_5",
+    "unique_id": "thermiagenesis_holding_set_point_heat_curve_y_5",
+    "name": "Set Point Heat Curve Y 5"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_heat_curve_y_6",
+    "unique_id": "thermiagenesis_holding_set_point_heat_curve_y_6",
+    "name": "Set Point Heat Curve Y 6"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_heat_curve_y_7",
+    "unique_id": "thermiagenesis_holding_set_point_heat_curve_y_7",
+    "name": "Set Point Heat Curve Y 7"
+  },
+  {
+    "platform": "number",
+    "key": "holding_heating_season_stop_temperature",
+    "unique_id": "thermiagenesis_holding_heating_season_stop_temperature",
+    "name": "Heating Season Stop Temperature"
+  },
+  {
+    "platform": "number",
+    "key": "holding_start_temperature_tap_water",
+    "unique_id": "thermiagenesis_holding_start_temperature_tap_water",
+    "name": "Start Temperature Tap Water"
+  },
+  {
+    "platform": "number",
+    "key": "holding_stop_temperature_tap_water",
+    "unique_id": "thermiagenesis_holding_stop_temperature_tap_water",
+    "name": "Stop Temperature Tap Water"
+  },
+  {
+    "platform": "number",
+    "key": "holding_minimum_allowed_gear_in_heating",
+    "unique_id": "thermiagenesis_holding_minimum_allowed_gear_in_heating",
+    "name": "Minimum Allowed Gear In Heating"
+  },
+  {
+    "platform": "number",
+    "key": "holding_maximum_allowed_gear_in_heating",
+    "unique_id": "thermiagenesis_holding_maximum_allowed_gear_in_heating",
+    "name": "Maximum Allowed Gear In Heating"
+  },
+  {
+    "platform": "number",
+    "key": "holding_maximum_allowed_gear_in_tap_water",
+    "unique_id": "thermiagenesis_holding_maximum_allowed_gear_in_tap_water",
+    "name": "Maximum Allowed Gear In Tap Water"
+  },
+  {
+    "platform": "number",
+    "key": "holding_minimum_allowed_gear_in_tap_water",
+    "unique_id": "thermiagenesis_holding_minimum_allowed_gear_in_tap_water",
+    "name": "Minimum Allowed Gear In Tap Water"
+  },
+  {
+    "platform": "number",
+    "key": "holding_cooling_mix_valve_set_point",
+    "unique_id": "thermiagenesis_holding_cooling_mix_valve_set_point",
+    "name": "Cooling Mix Valve Set Point"
+  },
+  {
+    "platform": "number",
+    "key": "holding_twc_mix_valve_set_point",
+    "unique_id": "thermiagenesis_holding_twc_mix_valve_set_point",
+    "name": "TWC Mix Valve Set Point"
+  },
+  {
+    "platform": "number",
+    "key": "holding_wcs_return_line_set_point",
+    "unique_id": "thermiagenesis_holding_wcs_return_line_set_point",
+    "name": "WCS Return Line Set Point"
+  },
+  {
+    "platform": "number",
+    "key": "holding_twc_mix_valve_lowest_allowed_opening_degree",
+    "unique_id": "thermiagenesis_holding_twc_mix_valve_lowest_allowed_opening_degree",
+    "name": "TWC Mix Valve Lowest Allowed Opening Degree"
+  },
+  {
+    "platform": "number",
+    "key": "holding_twc_mix_valve_highest_allowed_opening_degree",
+    "unique_id": "thermiagenesis_holding_twc_mix_valve_highest_allowed_opening_degree",
+    "name": "TWC Mix Valve Highest Allowed Opening Degree"
+  },
+  {
+    "platform": "number",
+    "key": "holding_twc_start_temperature_immersion_heater",
+    "unique_id": "thermiagenesis_holding_twc_start_temperature_immersion_heater",
+    "name": "TWC Start Temperature Immersion Heater"
+  },
+  {
+    "platform": "number",
+    "key": "holding_twc_start_delay_immersion_heater",
+    "unique_id": "thermiagenesis_holding_twc_start_delay_immersion_heater",
+    "name": "TWC Start Delay Immersion Heater"
+  },
+  {
+    "platform": "number",
+    "key": "holding_twc_stop_temperature_immersion_heater",
+    "unique_id": "thermiagenesis_holding_twc_stop_temperature_immersion_heater",
+    "name": "TWC Stop Temperature Immersion Heater"
+  },
+  {
+    "platform": "number",
+    "key": "holding_wcs_mix_valve_lowest_allowed_opening_degree",
+    "unique_id": "thermiagenesis_holding_wcs_mix_valve_lowest_allowed_opening_degree",
+    "name": "WCS Mix Valve Lowest Allowed Opening Degree"
+  },
+  {
+    "platform": "number",
+    "key": "holding_wcs_mix_valve_highest_allowed_opening_degree",
+    "unique_id": "thermiagenesis_holding_wcs_mix_valve_highest_allowed_opening_degree",
+    "name": "WCS Mix Valve Highest Allowed Opening Degree"
+  },
+  {
+    "platform": "number",
+    "key": "holding_mix_valve_2_lowest_allowed_opening_degree",
+    "unique_id": "thermiagenesis_holding_mix_valve_2_lowest_allowed_opening_degree",
+    "name": "Mix Valve 2 Lowest Allowed Opening Degree"
+  },
+  {
+    "platform": "number",
+    "key": "holding_mix_valve_2_highest_allowed_opening_degree",
+    "unique_id": "thermiagenesis_holding_mix_valve_2_highest_allowed_opening_degree",
+    "name": "Mix Valve 2 Highest Allowed Opening Degree"
+  },
+  {
+    "platform": "number",
+    "key": "holding_mix_valve_3_lowest_allowed_opening_degree",
+    "unique_id": "thermiagenesis_holding_mix_valve_3_lowest_allowed_opening_degree",
+    "name": "Mix Valve 3 Lowest Allowed Opening Degree"
+  },
+  {
+    "platform": "number",
+    "key": "holding_mix_valve_3_highest_allowed_opening_degree",
+    "unique_id": "thermiagenesis_holding_mix_valve_3_highest_allowed_opening_degree",
+    "name": "Mix Valve 3 Highest Allowed Opening Degree"
+  },
+  {
+    "platform": "number",
+    "key": "holding_mix_valve_4_lowest_allowed_opening_degree",
+    "unique_id": "thermiagenesis_holding_mix_valve_4_lowest_allowed_opening_degree",
+    "name": "Mix Valve 4 Lowest Allowed Opening Degree"
+  },
+  {
+    "platform": "number",
+    "key": "holding_mix_valve_4_highest_allowed_opening_degree",
+    "unique_id": "thermiagenesis_holding_mix_valve_4_highest_allowed_opening_degree",
+    "name": "Mix Valve 4 Highest Allowed Opening Degree"
+  },
+  {
+    "platform": "number",
+    "key": "holding_mix_valve_5_lowest_allowed_opening_degree",
+    "unique_id": "thermiagenesis_holding_mix_valve_5_lowest_allowed_opening_degree",
+    "name": "Mix Valve 5 Lowest Allowed Opening Degree"
+  },
+  {
+    "platform": "number",
+    "key": "holding_mix_valve_5_highest_allowed_opening_degree",
+    "unique_id": "thermiagenesis_holding_mix_valve_5_highest_allowed_opening_degree",
+    "name": "Mix Valve 5 Highest Allowed Opening Degree"
+  },
+  {
+    "platform": "number",
+    "key": "holding_surplus_heat_chiller_set_point",
+    "unique_id": "thermiagenesis_holding_surplus_heat_chiller_set_point",
+    "name": "Surplus Heat Chiller Set Point"
+  },
+  {
+    "platform": "number",
+    "key": "holding_cooling_supply_line_mix_valve_lowest_allowed_opening_degree",
+    "unique_id": "thermiagenesis_holding_cooling_supply_line_mix_valve_lowest_allowed_opening_degree",
+    "name": "Cooling Supply Line Mix Valve Lowest Allowed Opening Degree"
+  },
+  {
+    "platform": "number",
+    "key": "holding_cooling_supply_line_mix_valve_highest_allowed_opening_degree",
+    "unique_id": "thermiagenesis_holding_cooling_supply_line_mix_valve_highest_allowed_opening_degree",
+    "name": "Cooling Supply Line Mix Valve Highest Allowed Opening Degree"
+  },
+  {
+    "platform": "number",
+    "key": "holding_surplus_heat_opening_degree_for_starting_fan_1",
+    "unique_id": "thermiagenesis_holding_surplus_heat_opening_degree_for_starting_fan_1",
+    "name": "Surplus Heat Opening Degree For Starting Fan 1"
+  },
+  {
+    "platform": "number",
+    "key": "holding_surplus_heat_opening_degree_for_starting_fan_2",
+    "unique_id": "thermiagenesis_holding_surplus_heat_opening_degree_for_starting_fan_2",
+    "name": "Surplus Heat Opening Degree For Starting Fan 2"
+  },
+  {
+    "platform": "number",
+    "key": "holding_surplus_heat_opening_degree_for_stopping_fan_1",
+    "unique_id": "thermiagenesis_holding_surplus_heat_opening_degree_for_stopping_fan_1",
+    "name": "Surplus Heat Opening Degree For Stopping Fan 1"
+  },
+  {
+    "platform": "number",
+    "key": "holding_surplus_heat_opening_degree_for_stopping_fan_2",
+    "unique_id": "thermiagenesis_holding_surplus_heat_opening_degree_for_stopping_fan_2",
+    "name": "Surplus Heat Opening Degree For Stopping Fan 2"
+  },
+  {
+    "platform": "number",
+    "key": "holding_surplus_heat_lowest_allowed_opening_degree",
+    "unique_id": "thermiagenesis_holding_surplus_heat_lowest_allowed_opening_degree",
+    "name": "Surplus Heat Lowest Allowed Opening Degree"
+  },
+  {
+    "platform": "number",
+    "key": "holding_surplus_heat_highest_allowed_opening_degree",
+    "unique_id": "thermiagenesis_holding_surplus_heat_highest_allowed_opening_degree",
+    "name": "Surplus Heat Highest Allowed Opening Degree"
+  },
+  {
+    "platform": "number",
+    "key": "holding_pool_charge_set_point",
+    "unique_id": "thermiagenesis_holding_pool_charge_set_point",
+    "name": "Pool Charge Set Point"
+  },
+  {
+    "platform": "number",
+    "key": "holding_pool_mix_valve_lowest_allowed_opening_degree",
+    "unique_id": "thermiagenesis_holding_pool_mix_valve_lowest_allowed_opening_degree",
+    "name": "Pool Mix Valve Lowest Allowed Opening Degree"
+  },
+  {
+    "platform": "number",
+    "key": "holding_pool_mix_valve_highest_allowed_opening_degree",
+    "unique_id": "thermiagenesis_holding_pool_mix_valve_highest_allowed_opening_degree",
+    "name": "Pool Mix Valve Highest Allowed Opening Degree"
+  },
+  {
+    "platform": "number",
+    "key": "holding_gear_shift_delay_heating",
+    "unique_id": "thermiagenesis_holding_gear_shift_delay_heating",
+    "name": "Gear Shift Delay Heating"
+  },
+  {
+    "platform": "number",
+    "key": "holding_gear_shift_delay_pool",
+    "unique_id": "thermiagenesis_holding_gear_shift_delay_pool",
+    "name": "Gear Shift Delay Pool"
+  },
+  {
+    "platform": "number",
+    "key": "holding_gear_shift_delay_cooling",
+    "unique_id": "thermiagenesis_holding_gear_shift_delay_cooling",
+    "name": "Gear Shift Delay Cooling"
+  },
+  {
+    "platform": "number",
+    "key": "holding_brine_in_high_alarm_limit",
+    "unique_id": "thermiagenesis_holding_brine_in_high_alarm_limit",
+    "name": "Brine In High Alarm Limit"
+  },
+  {
+    "platform": "number",
+    "key": "holding_brine_in_low_alarm_limit",
+    "unique_id": "thermiagenesis_holding_brine_in_low_alarm_limit",
+    "name": "Brine In Low Alarm Limit"
+  },
+  {
+    "platform": "number",
+    "key": "holding_brine_out_low_alarm_limit",
+    "unique_id": "thermiagenesis_holding_brine_out_low_alarm_limit",
+    "name": "Brine Out Low Alarm Limit"
+  },
+  {
+    "platform": "number",
+    "key": "holding_brine_max_delta_limit",
+    "unique_id": "thermiagenesis_holding_brine_max_delta_limit",
+    "name": "Brine Max Delta Limit"
+  },
+  {
+    "platform": "number",
+    "key": "holding_hot_gas_pump_start_temperature_discharge_pipe",
+    "unique_id": "thermiagenesis_holding_hot_gas_pump_start_temperature_discharge_pipe",
+    "name": "Hot Gas Pump Start Temperature Discharge Pipe"
+  },
+  {
+    "platform": "number",
+    "key": "holding_hot_gas_pump_lower_stop_limit_temperature_discharge_pipe",
+    "unique_id": "thermiagenesis_holding_hot_gas_pump_lower_stop_limit_temperature_discharge_pipe",
+    "name": "Hot Gas Pump Lower Stop Limit Temperature Discharge Pipe"
+  },
+  {
+    "platform": "number",
+    "key": "holding_hot_gas_pump_upper_stop_limit_temperature_discharge_pipe",
+    "unique_id": "thermiagenesis_holding_hot_gas_pump_upper_stop_limit_temperature_discharge_pipe",
+    "name": "Hot Gas Pump Upper Stop Limit Temperature Discharge Pipe"
+  },
+  {
+    "platform": "number",
+    "key": "holding_external_additional_heater_start",
+    "unique_id": "thermiagenesis_holding_external_additional_heater_start",
+    "name": "External Additional Heater Start"
+  },
+  {
+    "platform": "number",
+    "key": "holding_condenser_pump_lowest_allowed_speed",
+    "unique_id": "thermiagenesis_holding_condenser_pump_lowest_allowed_speed",
+    "name": "Condenser Pump Lowest Allowed Speed"
+  },
+  {
+    "platform": "number",
+    "key": "holding_brine_pump_lowest_allowed_speed",
+    "unique_id": "thermiagenesis_holding_brine_pump_lowest_allowed_speed",
+    "name": "Brine Pump Lowest Allowed Speed"
+  },
+  {
+    "platform": "number",
+    "key": "holding_external_additional_heater_stop",
+    "unique_id": "thermiagenesis_holding_external_additional_heater_stop",
+    "name": "External Additional Heater Stop"
+  },
+  {
+    "platform": "number",
+    "key": "holding_condenser_pump_highest_allowed_speed",
+    "unique_id": "thermiagenesis_holding_condenser_pump_highest_allowed_speed",
+    "name": "Condenser Pump Highest Allowed Speed"
+  },
+  {
+    "platform": "number",
+    "key": "holding_brine_pump_highest_allowed_speed",
+    "unique_id": "thermiagenesis_holding_brine_pump_highest_allowed_speed",
+    "name": "Brine Pump Highest Allowed Speed"
+  },
+  {
+    "platform": "number",
+    "key": "holding_condenser_pump_standby_speed",
+    "unique_id": "thermiagenesis_holding_condenser_pump_standby_speed",
+    "name": "Condenser Pump Standby Speed"
+  },
+  {
+    "platform": "number",
+    "key": "holding_brine_pump_standby_speed",
+    "unique_id": "thermiagenesis_holding_brine_pump_standby_speed",
+    "name": "Brine Pump Standby Speed"
+  },
+  {
+    "platform": "number",
+    "key": "holding_minimum_allowed_gear_in_pool",
+    "unique_id": "thermiagenesis_holding_minimum_allowed_gear_in_pool",
+    "name": "Minimum Allowed Gear In Pool"
+  },
+  {
+    "platform": "number",
+    "key": "holding_maximum_allowed_gear_in_pool",
+    "unique_id": "thermiagenesis_holding_maximum_allowed_gear_in_pool",
+    "name": "Maximum Allowed Gear In Pool"
+  },
+  {
+    "platform": "number",
+    "key": "holding_minimum_allowed_gear_in_cooling",
+    "unique_id": "thermiagenesis_holding_minimum_allowed_gear_in_cooling",
+    "name": "Minimum Allowed Gear In Cooling"
+  },
+  {
+    "platform": "number",
+    "key": "holding_maximum_allowed_gear_in_cooling",
+    "unique_id": "thermiagenesis_holding_maximum_allowed_gear_in_cooling",
+    "name": "Maximum Allowed Gear In Cooling"
+  },
+  {
+    "platform": "number",
+    "key": "holding_start_temp_for_cooling",
+    "unique_id": "thermiagenesis_holding_start_temp_for_cooling",
+    "name": "Start Temp For Cooling"
+  },
+  {
+    "platform": "number",
+    "key": "holding_stop_temp_for_cooling",
+    "unique_id": "thermiagenesis_holding_stop_temp_for_cooling",
+    "name": "Stop Temp For Cooling"
+  },
+  {
+    "platform": "number",
+    "key": "holding_min_limitation_set_point_curve_radiator_mix_valve_1",
+    "unique_id": "thermiagenesis_holding_min_limitation_set_point_curve_radiator_mix_valve_1",
+    "name": "Min Limitation Set Point Curve Radiator Mix Valve 1"
+  },
+  {
+    "platform": "number",
+    "key": "holding_max_limitation_set_point_curve_radiator_mix_valve_1",
+    "unique_id": "thermiagenesis_holding_max_limitation_set_point_curve_radiator_mix_valve_1",
+    "name": "Max Limitation Set Point Curve Radiator Mix Valve 1"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_curve_y_coordinate_1_mix_valve_1",
+    "unique_id": "thermiagenesis_holding_set_point_curve_y_coordinate_1_mix_valve_1",
+    "name": "Set Point Curve Y Coordinate 1 Mix Valve 1"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_curve_y_coordinate_2_mix_valve_1",
+    "unique_id": "thermiagenesis_holding_set_point_curve_y_coordinate_2_mix_valve_1",
+    "name": "Set Point Curve Y Coordinate 2 Mix Valve 1"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_curve_y_coordinate_3_mix_valve_1",
+    "unique_id": "thermiagenesis_holding_set_point_curve_y_coordinate_3_mix_valve_1",
+    "name": "Set Point Curve Y Coordinate 3 Mix Valve 1"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_curve_y_coordinate_4_mix_valve_1",
+    "unique_id": "thermiagenesis_holding_set_point_curve_y_coordinate_4_mix_valve_1",
+    "name": "Set Point Curve Y Coordinate 4 Mix Valve 1"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_curve_y_coordinate_5_mix_valve_1",
+    "unique_id": "thermiagenesis_holding_set_point_curve_y_coordinate_5_mix_valve_1",
+    "name": "Set Point Curve Y Coordinate 5 Mix Valve 1"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_curve_y_coordinate_6_mix_valve_1",
+    "unique_id": "thermiagenesis_holding_set_point_curve_y_coordinate_6_mix_valve_1",
+    "name": "Set Point Curve Y Coordinate 6 Mix Valve 1"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_curve_y_coordinate_7_mix_valve_1",
+    "unique_id": "thermiagenesis_holding_set_point_curve_y_coordinate_7_mix_valve_1",
+    "name": "Set Point Curve Y Coordinate 7 Mix Valve 1"
+  },
+  {
+    "platform": "number",
+    "key": "holding_fixed_system_supply_set_point",
+    "unique_id": "thermiagenesis_holding_fixed_system_supply_set_point",
+    "name": "Fixed System Supply Set Point"
+  },
+  {
+    "platform": "number",
+    "key": "holding_min_limitation_set_point_curve_radiator_mix_valve_2",
+    "unique_id": "thermiagenesis_holding_min_limitation_set_point_curve_radiator_mix_valve_2",
+    "name": "Min Limitation Set Point Curve Radiator Mix Valve 2"
+  },
+  {
+    "platform": "number",
+    "key": "holding_max_limitation_set_point_curve_radiator_mix_valve_2",
+    "unique_id": "thermiagenesis_holding_max_limitation_set_point_curve_radiator_mix_valve_2",
+    "name": "Max Limitation Set Point Curve Radiator Mix Valve 2"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_curve_y_coordinate_1_mix_valve_2",
+    "unique_id": "thermiagenesis_holding_set_point_curve_y_coordinate_1_mix_valve_2",
+    "name": "Set Point Curve Y Coordinate 1 Mix Valve 2"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_curve_y_coordinate_2_mix_valve_2",
+    "unique_id": "thermiagenesis_holding_set_point_curve_y_coordinate_2_mix_valve_2",
+    "name": "Set Point Curve Y Coordinate 2 Mix Valve 2"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_curve_y_coordinate_3_mix_valve_2",
+    "unique_id": "thermiagenesis_holding_set_point_curve_y_coordinate_3_mix_valve_2",
+    "name": "Set Point Curve Y Coordinate 3 Mix Valve 2"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_curve_y_coordinate_4_mix_valve_2",
+    "unique_id": "thermiagenesis_holding_set_point_curve_y_coordinate_4_mix_valve_2",
+    "name": "Set Point Curve Y Coordinate 4 Mix Valve 2"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_curve_y_coordinate_5_mix_valve_2",
+    "unique_id": "thermiagenesis_holding_set_point_curve_y_coordinate_5_mix_valve_2",
+    "name": "Set Point Curve Y Coordinate 5 Mix Valve 2"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_curve_y_coordinate_6_mix_valve_2",
+    "unique_id": "thermiagenesis_holding_set_point_curve_y_coordinate_6_mix_valve_2",
+    "name": "Set Point Curve Y Coordinate 6 Mix Valve 2"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_curve_y_coordinate_7_mix_valve_2",
+    "unique_id": "thermiagenesis_holding_set_point_curve_y_coordinate_7_mix_valve_2",
+    "name": "Set Point Curve Y Coordinate 7 Mix Valve 2"
+  },
+  {
+    "platform": "number",
+    "key": "holding_min_limitation_set_point_curve_radiator_mix_valve_3",
+    "unique_id": "thermiagenesis_holding_min_limitation_set_point_curve_radiator_mix_valve_3",
+    "name": "Min Limitation Set Point Curve Radiator Mix Valve 3"
+  },
+  {
+    "platform": "number",
+    "key": "holding_max_limitation_set_point_curve_radiator_mix_valve_3",
+    "unique_id": "thermiagenesis_holding_max_limitation_set_point_curve_radiator_mix_valve_3",
+    "name": "Max Limitation Set Point Curve Radiator Mix Valve 3"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_curve_y_coordinate_1_mix_valve_3",
+    "unique_id": "thermiagenesis_holding_set_point_curve_y_coordinate_1_mix_valve_3",
+    "name": "Set Point Curve Y Coordinate 1 Mix Valve 3"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_curve_y_coordinate_2_mix_valve_3",
+    "unique_id": "thermiagenesis_holding_set_point_curve_y_coordinate_2_mix_valve_3",
+    "name": "Set Point Curve Y Coordinate 2 Mix Valve 3"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_curve_y_coordinate_3_mix_valve_3",
+    "unique_id": "thermiagenesis_holding_set_point_curve_y_coordinate_3_mix_valve_3",
+    "name": "Set Point Curve Y Coordinate 3 Mix Valve 3"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_curve_y_coordinate_4_mix_valve_3",
+    "unique_id": "thermiagenesis_holding_set_point_curve_y_coordinate_4_mix_valve_3",
+    "name": "Set Point Curve Y Coordinate 4 Mix Valve 3"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_curve_y_coordinate_5_mix_valve_3",
+    "unique_id": "thermiagenesis_holding_set_point_curve_y_coordinate_5_mix_valve_3",
+    "name": "Set Point Curve Y Coordinate 5 Mix Valve 3"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_curve_y_coordinate_6_mix_valve_3",
+    "unique_id": "thermiagenesis_holding_set_point_curve_y_coordinate_6_mix_valve_3",
+    "name": "Set Point Curve Y Coordinate 6 Mix Valve 3"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_curve_y_coordinate_7_mix_valve_3",
+    "unique_id": "thermiagenesis_holding_set_point_curve_y_coordinate_7_mix_valve_3",
+    "name": "Set Point Curve Y Coordinate 7 Mix Valve 3"
+  },
+  {
+    "platform": "number",
+    "key": "holding_min_limitation_set_point_curve_radiator_mix_valve_4",
+    "unique_id": "thermiagenesis_holding_min_limitation_set_point_curve_radiator_mix_valve_4",
+    "name": "Min Limitation Set Point Curve Radiator Mix Valve 4"
+  },
+  {
+    "platform": "number",
+    "key": "holding_max_limitation_set_point_curve_radiator_mix_valve_4",
+    "unique_id": "thermiagenesis_holding_max_limitation_set_point_curve_radiator_mix_valve_4",
+    "name": "Max Limitation Set Point Curve Radiator Mix Valve 4"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_curve_y_coordinate_1_mix_valve_4",
+    "unique_id": "thermiagenesis_holding_set_point_curve_y_coordinate_1_mix_valve_4",
+    "name": "Set Point Curve Y Coordinate 1 Mix Valve 4"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_curve_y_coordinate_2_mix_valve_4",
+    "unique_id": "thermiagenesis_holding_set_point_curve_y_coordinate_2_mix_valve_4",
+    "name": "Set Point Curve Y Coordinate 2 Mix Valve 4"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_curve_y_coordinate_3_mix_valve_4",
+    "unique_id": "thermiagenesis_holding_set_point_curve_y_coordinate_3_mix_valve_4",
+    "name": "Set Point Curve Y Coordinate 3 Mix Valve 4"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_curve_y_coordinate_4_mix_valve_4",
+    "unique_id": "thermiagenesis_holding_set_point_curve_y_coordinate_4_mix_valve_4",
+    "name": "Set Point Curve Y Coordinate 4 Mix Valve 4"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_curve_y_coordinate_5_mix_valve_4",
+    "unique_id": "thermiagenesis_holding_set_point_curve_y_coordinate_5_mix_valve_4",
+    "name": "Set Point Curve Y Coordinate 5 Mix Valve 4"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_curve_y_coordinate_6_mix_valve_4",
+    "unique_id": "thermiagenesis_holding_set_point_curve_y_coordinate_6_mix_valve_4",
+    "name": "Set Point Curve Y Coordinate 6 Mix Valve 4"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_curve_y_coordinate_7_mix_valve_4",
+    "unique_id": "thermiagenesis_holding_set_point_curve_y_coordinate_7_mix_valve_4",
+    "name": "Set Point Curve Y Coordinate 7 Mix Valve 4"
+  },
+  {
+    "platform": "number",
+    "key": "holding_min_limitation_set_point_curve_radiator_mix_valve_5",
+    "unique_id": "thermiagenesis_holding_min_limitation_set_point_curve_radiator_mix_valve_5",
+    "name": "Min Limitation Set Point Curve Radiator Mix Valve 5"
+  },
+  {
+    "platform": "number",
+    "key": "holding_max_limitation_set_point_curve_radiator_mix_valve_5",
+    "unique_id": "thermiagenesis_holding_max_limitation_set_point_curve_radiator_mix_valve_5",
+    "name": "Max Limitation Set Point Curve Radiator Mix Valve 5"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_curve_y_coordinate_1_mix_valve_5",
+    "unique_id": "thermiagenesis_holding_set_point_curve_y_coordinate_1_mix_valve_5",
+    "name": "Set Point Curve Y Coordinate 1 Mix Valve 5"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_curve_y_coordinate_2_mix_valve_5",
+    "unique_id": "thermiagenesis_holding_set_point_curve_y_coordinate_2_mix_valve_5",
+    "name": "Set Point Curve Y Coordinate 2 Mix Valve 5"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_curve_y_coordinate_3_mix_valve_5",
+    "unique_id": "thermiagenesis_holding_set_point_curve_y_coordinate_3_mix_valve_5",
+    "name": "Set Point Curve Y Coordinate 3 Mix Valve 5"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_curve_y_coordinate_4_mix_valve_5",
+    "unique_id": "thermiagenesis_holding_set_point_curve_y_coordinate_4_mix_valve_5",
+    "name": "Set Point Curve Y Coordinate 4 Mix Valve 5"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_curve_y_coordinate_5_mix_valve_5",
+    "unique_id": "thermiagenesis_holding_set_point_curve_y_coordinate_5_mix_valve_5",
+    "name": "Set Point Curve Y Coordinate 5 Mix Valve 5"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_curve_y_coordinate_6_mix_valve_5",
+    "unique_id": "thermiagenesis_holding_set_point_curve_y_coordinate_6_mix_valve_5",
+    "name": "Set Point Curve Y Coordinate 6 Mix Valve 5"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_curve_y_coordinate_7_mix_valve_5",
+    "unique_id": "thermiagenesis_holding_set_point_curve_y_coordinate_7_mix_valve_5",
+    "name": "Set Point Curve Y Coordinate 7 Mix Valve 5"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_return_temp_from_pool_to_heat_exchanger",
+    "unique_id": "thermiagenesis_holding_set_point_return_temp_from_pool_to_heat_exchanger",
+    "name": "Set Point Return Temp From Pool To Heat Exchanger"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_pool_hysteresis",
+    "unique_id": "thermiagenesis_holding_set_point_pool_hysteresis",
+    "name": "Set Point Pool Hysteresis"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_for_supply_line_temp_passive_cooling_with_mixing_valve_1",
+    "unique_id": "thermiagenesis_holding_set_point_for_supply_line_temp_passive_cooling_with_mixing_valve_1",
+    "name": "Set Point For Supply Line Temp Passive Cooling With Mixing Valve 1"
+  },
+  {
+    "platform": "number",
+    "key": "holding_set_point_minimum_outdoor_temp_when_cooling_is_permitted",
+    "unique_id": "thermiagenesis_holding_set_point_minimum_outdoor_temp_when_cooling_is_permitted",
+    "name": "Set Point Minimum Outdoor Temp When Cooling Is Permitted"
+  },
+  {
+    "platform": "number",
+    "key": "holding_external_heater_outdoor_temp_limit",
+    "unique_id": "thermiagenesis_holding_external_heater_outdoor_temp_limit",
+    "name": "External Heater Outdoor Temp Limit"
+  },
+  {
+    "platform": "number",
+    "key": "holding_selected_mode_for_mixing_valve_2",
+    "unique_id": "thermiagenesis_holding_selected_mode_for_mixing_valve_2",
+    "name": "Selected Mode For Mixing Valve 2"
+  },
+  {
+    "platform": "number",
+    "key": "holding_desired_cooling_temperature_setpoint_mixing_valve_2",
+    "unique_id": "thermiagenesis_holding_desired_cooling_temperature_setpoint_mixing_valve_2",
+    "name": "Desired Cooling Temperature Setpoint Mixing Valve 2"
+  },
+  {
+    "platform": "number",
+    "key": "holding_seasonal_cooling_temperature_outdoor_mixing_valve_2",
+    "unique_id": "thermiagenesis_holding_seasonal_cooling_temperature_outdoor_mixing_valve_2",
+    "name": "Seasonal Cooling Temperature Outdoor Mixing Valve 2"
+  },
+  {
+    "platform": "number",
+    "key": "holding_seasonal_heating_temperature_outdoor_mixing_valve_2",
+    "unique_id": "thermiagenesis_holding_seasonal_heating_temperature_outdoor_mixing_valve_2",
+    "name": "Seasonal Heating Temperature Outdoor Mixing Valve 2"
+  },
+  {
+    "platform": "number",
+    "key": "holding_selected_mode_for_mixing_valve_3",
+    "unique_id": "thermiagenesis_holding_selected_mode_for_mixing_valve_3",
+    "name": "Selected Mode For Mixing Valve 3"
+  },
+  {
+    "platform": "number",
+    "key": "holding_desired_cooling_temperature_setpoint_mixing_valve_3",
+    "unique_id": "thermiagenesis_holding_desired_cooling_temperature_setpoint_mixing_valve_3",
+    "name": "Desired Cooling Temperature Setpoint Mixing Valve 3"
+  },
+  {
+    "platform": "number",
+    "key": "holding_seasonal_cooling_temperature_outdoor_mixing_valve_3",
+    "unique_id": "thermiagenesis_holding_seasonal_cooling_temperature_outdoor_mixing_valve_3",
+    "name": "Seasonal Cooling Temperature Outdoor Mixing Valve 3"
+  },
+  {
+    "platform": "number",
+    "key": "holding_seasonal_heating_temperature_outdoor_mixing_valve_3",
+    "unique_id": "thermiagenesis_holding_seasonal_heating_temperature_outdoor_mixing_valve_3",
+    "name": "Seasonal Heating Temperature Outdoor Mixing Valve 3"
+  },
+  {
+    "platform": "number",
+    "key": "holding_selected_mode_for_mixing_valve_4",
+    "unique_id": "thermiagenesis_holding_selected_mode_for_mixing_valve_4",
+    "name": "Selected Mode For Mixing Valve 4"
+  },
+  {
+    "platform": "number",
+    "key": "holding_desired_cooling_temperature_setpoint_mixing_valve_4",
+    "unique_id": "thermiagenesis_holding_desired_cooling_temperature_setpoint_mixing_valve_4",
+    "name": "Desired Cooling Temperature Setpoint Mixing Valve 4"
+  },
+  {
+    "platform": "number",
+    "key": "holding_seasonal_cooling_temperature_outdoor_mixing_valve_4",
+    "unique_id": "thermiagenesis_holding_seasonal_cooling_temperature_outdoor_mixing_valve_4",
+    "name": "Seasonal Cooling Temperature Outdoor Mixing Valve 4"
+  },
+  {
+    "platform": "number",
+    "key": "holding_seasonal_heating_temperature_outdoor_temp_mixing_valve_4",
+    "unique_id": "thermiagenesis_holding_seasonal_heating_temperature_outdoor_temp_mixing_valve_4",
+    "name": "Seasonal Heating Temperature Outdoor Temp Mixing Valve 4"
+  },
+  {
+    "platform": "number",
+    "key": "holding_selected_mode_for_mixing_valve_5",
+    "unique_id": "thermiagenesis_holding_selected_mode_for_mixing_valve_5",
+    "name": "Selected Mode For Mixing Valve 5"
+  },
+  {
+    "platform": "number",
+    "key": "holding_desired_cooling_temperature_setpoint_mixing_valve_5",
+    "unique_id": "thermiagenesis_holding_desired_cooling_temperature_setpoint_mixing_valve_5",
+    "name": "Desired Cooling Temperature Setpoint Mixing Valve 5"
+  },
+  {
+    "platform": "number",
+    "key": "holding_seasonal_cooling_temperature_outdoor_mixing_valve_5",
+    "unique_id": "thermiagenesis_holding_seasonal_cooling_temperature_outdoor_mixing_valve_5",
+    "name": "Seasonal Cooling Temperature Outdoor Mixing Valve 5"
+  },
+  {
+    "platform": "number",
+    "key": "holding_seasonal_heating_temperature_outdoor_mixing_valve_5",
+    "unique_id": "thermiagenesis_holding_seasonal_heating_temperature_outdoor_mixing_valve_5",
+    "name": "Seasonal Heating Temperature Outdoor Mixing Valve 5"
+  }
+]

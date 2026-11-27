@@ -1,63 +1,48 @@
-"""Test Thermia Genesis setup process."""
+"""Setup, firmware, refresh and unload through the serialized worker."""
+
+from unittest.mock import AsyncMock
+
 import pytest
-from custom_components.thermiagenesis import (
-    async_reload_entry,
-)
-from custom_components.thermiagenesis import (
-    async_setup_entry,
-)
-from custom_components.thermiagenesis import (
-    async_unload_entry,
-)
-from custom_components.thermiagenesis import (
-    ThermiaDataUpdateCoordinator,
-)
-from custom_components.thermiagenesis.const import (
-    DOMAIN,
-)
-from homeassistant.exceptions import ConfigEntryNotReady
+import thermia_genesis_modbus.const as thermiaconst
+from custom_components.thermiagenesis.const import DOMAIN
+from homeassistant.config_entries import ConfigEntryState
+from homeassistant.helpers.update_coordinator import UpdateFailed
 from pytest_homeassistant_custom_component.common import MockConfigEntry
 
-from .const import MOCK_CONFIG
+
+async def test_setup_populates_entities_and_firmware(hass, pump, connection):
+    entry = MockConfigEntry(domain=DOMAIN, data=connection)
+    entry.add_to_hass(hass)
+    assert await hass.config_entries.async_setup(entry.entry_id)
+    await hass.async_block_till_done()
+    coordinator = hass.data[DOMAIN][entry.entry_id]
+    assert coordinator.firmware == "17.3.145"
+    assert len(pump.requests[0]) == 3
+    assert len(pump.requests[-1]) > 3
+    assert coordinator.data[thermiaconst.ATTR_INPUT_ROOM_TEMPERATURE_SENSOR] == 21.5
+    assert await hass.config_entries.async_unload(entry.entry_id)
+    # HA can also invoke the coordinator's registered unload callback.
+    pump.async_close.assert_awaited()
 
 
-# We can pass fixtures as defined in conftest.py to tell pytest to use the fixture
-# for a given test. We can also leverage fixtures and mocks that are available in
-# Home Assistant using the pytest_homeassistant_custom_component plugin.
-# Assertions allow you to verify that the return value of whatever is on the left
-# side of the assertion matches with the right side.
-async def test_setup_unload_and_reload_entry(hass, bypass_get_data):
-    """Test entry setup and unload."""
-    # Create a mock entry so we don't have to go through config flow
-    config_entry = MockConfigEntry(domain=DOMAIN, data=MOCK_CONFIG, entry_id="test")
-
-    # Set up the entry and assert that the values set during setup are where we expect
-    # them to be. Because we have patched the ThermiaDataUpdateCoordinator.async_get_data
-    # call, no code from custom_components/thermiagenesis/api.py actually runs.
-    assert await async_setup_entry(hass, config_entry)
-    assert DOMAIN in hass.data and config_entry.entry_id in hass.data[DOMAIN]
-    assert (
-        type(hass.data[DOMAIN][config_entry.entry_id]) is ThermiaDataUpdateCoordinator
-    )
-
-    # Reload the entry and assert that the data from above is still there
-    assert await async_reload_entry(hass, config_entry) is None
-    assert DOMAIN in hass.data and config_entry.entry_id in hass.data[DOMAIN]
-    assert (
-        type(hass.data[DOMAIN][config_entry.entry_id]) is ThermiaDataUpdateCoordinator
-    )
-
-    # Unload the entry and verify that the data has been removed
-    assert await async_unload_entry(hass, config_entry)
-    assert config_entry.entry_id not in hass.data[DOMAIN]
+async def test_setup_retries_after_connection_failure(hass, pump, connection):
+    pump.async_read.side_effect = ConnectionError("Pump offline")
+    entry = MockConfigEntry(domain=DOMAIN, data=connection)
+    entry.add_to_hass(hass)
+    assert not await hass.config_entries.async_setup(entry.entry_id)
+    assert entry.state is ConfigEntryState.SETUP_RETRY
 
 
-async def test_setup_entry_exception(hass, error_on_get_data):
-    """Test ConfigEntryNotReady when API raises an exception during entry setup."""
-    config_entry = MockConfigEntry(domain=DOMAIN, data=MOCK_CONFIG, entry_id="test")
-
-    # In this case we are testing the condition where async_setup_entry raises
-    # ConfigEntryNotReady using the `error_on_get_data` fixture which simulates
-    # an error.
-    with pytest.raises(ConfigEntryNotReady):
-        assert await async_setup_entry(hass, config_entry)
+async def test_writes_use_the_shared_worker(hass, pump, connection):
+    entry = MockConfigEntry(domain=DOMAIN, data=connection)
+    entry.add_to_hass(hass)
+    assert await hass.config_entries.async_setup(entry.entry_id)
+    coordinator = hass.data[DOMAIN][entry.entry_id]
+    register = thermiaconst.ATTR_HOLDING_COMFORT_WHEEL_SETTING
+    await coordinator._async_set_data(register, 19)
+    pump.async_write.assert_awaited_once_with(register, 19)
+    pump.async_write = AsyncMock(side_effect=ConnectionError("Pump offline"))
+    with pytest.raises(UpdateFailed, match="Pump offline"):
+        await coordinator._async_set_data(register, 19)
+    coordinator.data = {}
+    assert coordinator.firmware is None

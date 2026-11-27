@@ -1,27 +1,100 @@
 import logging
 
+from homeassistant.components.sensor import SensorDeviceClass
+from homeassistant.components.sensor import SensorEntity
 from homeassistant.components.sensor import SensorStateClass
-from homeassistant.helpers.entity import Entity
-from pythermiagenesis.const import REGISTERS
+from thermia_genesis_modbus.const import KEY_DATATYPE
+from thermia_genesis_modbus.const import REGISTERS
+from thermia_genesis_modbus.const import TYPE_STATUS
 
 from .const import ATTR_CLASS
 from .const import ATTR_DEFAULT_ENABLED
 from .const import ATTR_ICON
 from .const import ATTR_LABEL
-from .const import ATTR_MANUFACTURER
+from .const import ATTR_OPTIONS
 from .const import ATTR_STATE_CLASS
 from .const import ATTR_UNIT
 from .const import DOMAIN
 from .const import HEATPUMP_ALARMS
 from .const import HEATPUMP_ATTRIBUTES
 from .const import HEATPUMP_SENSOR
+from .const import room_temperature_is_present
+from .const import ROOM_TEMPERATURE_REGISTER
 from .const import SENSOR_TYPES
+from .entity import build_device_info
 
 ATTR_COUNTER = "counter"
-ATTR_FIRMWARE = "firmware"
-ATTR_MODEL = "Diplomat Inverter Duo"
 
 _LOGGER = logging.getLogger(__name__)
+
+# The text thermia_genesis_modbus decodes demand (TYPE_STATUS) registers to.
+# Anything it does not recognise comes back as "OFF".
+STATUS_OPTIONS = [
+    "OFF",
+    "Manual Operation",
+    "Defrost",
+    "Hot water",
+    "Heat",
+    "Cool",
+    "Pool",
+    "Anti legionella",
+    "Standby",
+    "No demand",
+]
+
+
+def is_status(kind):
+    """Return True if the register holds a demand status, shown as text."""
+    return REGISTERS[kind][KEY_DATATYPE] == TYPE_STATUS
+
+
+def named_values(kind):
+    """Return the register's value-to-text map, or None if it is a plain number."""
+    return SENSOR_TYPES[kind].get(ATTR_OPTIONS)
+
+
+def is_enum(kind):
+    return is_status(kind) or named_values(kind) is not None
+
+
+def sensor_device_class(kind):
+    if is_enum(kind):
+        return SensorDeviceClass.ENUM
+    return SENSOR_TYPES[kind].get(ATTR_CLASS, None)
+
+
+def sensor_state_class(kind):
+    # A text state is not a measurement; with a state class the history
+    # view draws an empty statistics graph instead of the state timeline.
+    if is_enum(kind):
+        return None
+    return SENSOR_TYPES[kind].get(ATTR_STATE_CLASS, SensorStateClass.MEASUREMENT)
+
+
+def sensor_options(kind):
+    if is_status(kind):
+        return STATUS_OPTIONS
+    if named_values(kind) is not None:
+        return list(named_values(kind).values())
+    return None
+
+
+def sensor_state(kind, value):
+    """Return the state for a raw register value.
+
+    A register with named values shows the name; a value without a name is
+    unknown, since an enum sensor may only report one of its options. Numeric
+    states retain their previous representation, including scaled gear values.
+    """
+    names = named_values(kind)
+    if value is None:
+        return None
+    if names is None:
+        return value
+    try:
+        return names.get(int(value))
+    except (TypeError, ValueError):
+        return None
 
 
 async def async_setup_entry(hass, config_entry, async_add_entities):
@@ -30,13 +103,7 @@ async def async_setup_entry(hass, config_entry, async_add_entities):
 
     sensors = []
 
-    device_info = {
-        "identifiers": {(DOMAIN, ATTR_MODEL)},
-        "name": ATTR_MODEL,
-        "manufacturer": ATTR_MANUFACTURER,
-        "model": ATTR_MODEL,
-        "sw_version": coordinator.data.get(ATTR_FIRMWARE),
-    }
+    device_info = build_device_info(coordinator, config_entry)
 
     sensors.append(ThermiaHeatpumpSensor(coordinator, HEATPUMP_SENSOR, device_info))
     for sensor in SENSOR_TYPES:
@@ -45,7 +112,7 @@ async def async_setup_entry(hass, config_entry, async_add_entities):
     async_add_entities(sensors, False)
 
 
-class ThermiaHeatpumpSensor(Entity):
+class ThermiaHeatpumpSensor(SensorEntity):
     """Define a Thermia heatpump sensor."""
 
     def __init__(self, coordinator, kind, device_info):
@@ -100,6 +167,21 @@ class ThermiaHeatpumpSensor(Entity):
         return SENSOR_TYPES[self.kind].get(ATTR_UNIT, None)
 
     @property
+    def device_class(self):
+        """Return de device class of the sensor."""
+        return sensor_device_class(self.kind)
+
+    @property
+    def state_class(self):
+        """Return de device class of the sensor."""
+        return sensor_state_class(self.kind)
+
+    @property
+    def options(self):
+        """Return the possible states of an enum sensor."""
+        return sensor_options(self.kind)
+
+    @property
     def available(self):
         """Return True if entity is available."""
         return self.coordinator.last_update_success
@@ -143,7 +225,7 @@ class ThermiaHeatpumpSensor(Entity):
         await self.coordinator.async_request_refresh()
 
 
-class ThermiaGenericSensor(Entity):
+class ThermiaGenericSensor(SensorEntity):
     """Define a Thermia generic sensor."""
 
     def __init__(self, coordinator, kind, device_info):
@@ -164,8 +246,7 @@ class ThermiaGenericSensor(Entity):
     @property
     def state(self):
         """Return the state."""
-        val = self.coordinator.data.get(self.kind)
-        return val
+        return sensor_state(self.kind, self.coordinator.data.get(self.kind))
 
     @property
     def extra_state_attributes(self):
@@ -190,19 +271,27 @@ class ThermiaGenericSensor(Entity):
     @property
     def device_class(self):
         """Return de device class of the sensor."""
-        return SENSOR_TYPES[self.kind].get(ATTR_CLASS, None)
+        return sensor_device_class(self.kind)
 
     @property
     def state_class(self):
         """Return de device class of the sensor."""
-        return SENSOR_TYPES[self.kind].get(
-            ATTR_STATE_CLASS, SensorStateClass.MEASUREMENT
-        )
+        return sensor_state_class(self.kind)
+
+    @property
+    def options(self):
+        """Return the possible states of an enum sensor."""
+        return sensor_options(self.kind)
 
     @property
     def available(self):
         """Return True if entity is available."""
-        return self.coordinator.last_update_success
+        if not self.coordinator.last_update_success:
+            return False
+        if self.kind == ROOM_TEMPERATURE_REGISTER:
+            # No room sensor wired: input 121 reads a ~200 C placeholder.
+            return room_temperature_is_present(self.coordinator.data.get(self.kind))
+        return True
 
     @property
     def should_poll(self):
